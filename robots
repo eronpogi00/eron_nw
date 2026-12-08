@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /account
+Disallow: /checkout
+Disallow: /cart
+Disallow: /admin
+Disallow: /dispatch
+Disallow: /map
+Sitemap: https://your-site.netlify.app/sitemap.xml

@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <base href="/">
+  <title id="meta-title">NISU Water — Bottled Water, Water Refill Delivery &amp; Dispensers in Estancia, Iloilo</title>
+  <meta name="description" id="meta-desc" content="Order safe, affordable purified, mineral, and alkaline water refills, bottled water cases, dispensers, and flasks with fast delivery near NISU Main Campus &amp; Estancia, Iloilo.">
+  <meta name="keywords" content="water delivery near NISU, affordable bottled water, water refill delivery, bulk water order, Estancia Iloilo water station, NISU Water">
+  <meta name="robots" id="meta-robots" content="index, follow">
+  <meta property="og:title" content="NISU Water — Water Refill &amp; Hydration Store">
+  <meta property="og:description" content="Safe, affordable drinking water delivered across NISU Main Campus and Estancia, Iloilo.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="nisu-logo.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "NISU Water (NISU Waters)",
+    "description": "Safe, affordable bottled water, 5-gallon water refills, dispensers, and hydration accessories serving NISU Main Campus and Estancia, Iloilo.",
+    "telephone": "+63 917 000 0000",
+    "email": "orders@nisuwater.ph",
+    "address": { "@type": "PostalAddress", "streetAddress": "J.T. Reyes Ave, NISU Main Campus", "addressLocality": "Estancia", "addressRegion": "Iloilo", "addressCountry": "PH" },
+    "openingHours": "Mo-Su 08:00-18:00"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "What areas does NISU Water deliver to?", "acceptedAnswer": { "@type": "Answer", "text": "We deliver across NISU Main Campus buildings and dormitories as well as Estancia, Iloilo barangays." } },
+      { "@type": "Question", "name": "How much is the delivery fee?", "acceptedAnswer": { "@type": "Answer", "text": "FREE inside NISU Main Campus and on orders ₱300+ across Estancia. Orders under ₱300 outside campus have a ₱20 fee." } }
+    ]
+  }
+  </script>
+
+  <script>try { if (localStorage.getItem('nisu_theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) {}</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>tailwind.config = { darkMode: 'class', theme: { extend: { fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'], mono: ['JetBrains Mono', 'monospace'] } } } };</script>
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
+    .drag-over { border-color: #06b6d4 !important; background-color: rgba(6, 182, 212, 0.08) !important; }
+    .truck-glow { filter: drop-shadow(0 0 10px rgba(245, 158, 11, 0.8)); }
+    .strength-seg { transition: background-color .2s ease; }
+    .logo-img { object-fit: contain; }
+    .role-hidden { display: none !important; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen flex flex-col transition-colors duration-200">
+
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-[95] transform translate-y-24 opacity-0 transition-all duration-300 max-w-md px-4 py-3 rounded-2xl bg-slate-900 text-white border border-slate-700 shadow-2xl flex items-center gap-3 text-xs">
+    <span id="toast-icon">✓</span><span id="toast-text" class="flex-1">Notification</span>
+  </div>
+
+  <!-- TOP PROMO STRIP -->
+  <div class="bg-slate-950 text-slate-100 text-[11px] py-1.5 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="px-1.5 py-0.5 rounded bg-cyan-500 text-slate-950 font-extrabold uppercase text-[10px]">Campus Saver</span>
+        <span>FREE Delivery inside NISU Main Campus &amp; orders ₱300+ in Estancia · Code <strong class="font-mono text-cyan-300">NISU10</strong> for 10% off</span>
+      </div>
+      <div class="hidden sm:flex items-center gap-4 text-slate-400">
+        <button onclick="switchTab('track')" class="hover:text-white">Track Order</button>
+        <button onclick="switchTab('faq')" class="hover:text-white">Help &amp; FAQ</button>
+        <span class="font-mono text-cyan-300" data-cfg="hotline">+63 917 000 0000</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 shrink-0 cursor-pointer" onclick="switchTab('home')">
+        <img src="nisu-logo.png" alt="NISU Water Logo" class="logo-img w-10 h-10" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+        <div style="display:none" class="w-9 h-9 rounded-xl bg-cyan-600 text-white items-center justify-center shadow-md"><svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></div>
+        <div class="leading-tight">
+          <span class="text-base font-extrabold tracking-tight uppercase">NISU <span class="text-cyan-600 dark:text-cyan-400">Water</span></span>
+          <div class="text-[10px] text-slate-400 font-medium hidden sm:block">Campus &amp; Estancia Hydration Store</div>
+        </div>
+      </div>
+
+      <form onsubmit="handleHeaderSearch(event)" class="hidden md:flex flex-1 max-w-xl relative">
+        <input type="search" id="header-search-input" oninput="onHeaderSearchInput(this.value)" placeholder="Search bottled water, 5-gallon refills, dispensers, flasks..." aria-label="Search products" class="w-full pl-4 pr-20 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-cyan-500/40">
+        <button type="submit" class="absolute right-1.5 top-1 bottom-1 px-3 rounded-lg bg-slate-900 dark:bg-cyan-600 text-white text-[11px] font-bold">Search</button>
+        <div id="search-suggestions" class="hidden absolute left-0 right-0 top-full mt-1.5 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl shadow-2xl overflow-hidden z-50"></div>
+      </form>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button onclick="toggleDarkMode()" class="p-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-700" title="Toggle Theme" aria-label="Toggle theme">
+          <svg class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <svg class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button onclick="openAccountTab('wishlist')" class="relative p-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-700" title="Saved Products" aria-label="Saved products">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span id="wishlist-badge" class="hidden absolute -top-1.5 -right-1.5 min-w-[18px] h-[18px] px-1 rounded-full bg-rose-500 text-white text-[10px] font-bold flex items-center justify-center">0</span>
+        </button>
+        <button onclick="openCartDrawer()" class="relative flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-900 dark:bg-slate-800 text-white text-xs font-bold border border-slate-700" aria-label="Open cart">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="hidden sm:inline">Cart</span>
+          <span id="cart-badge" class="px-1.5 py-0.5 rounded-full bg-cyan-500 text-slate-950 font-mono text-[10px] font-extrabold">0</span>
+        </button>
+        <div id="header-guest-btns"><button onclick="openAuthModal('login')" class="px-3.5 py-2 rounded-xl bg-cyan-600 hover:bg-cyan-700 text-white text-xs font-bold shadow-sm">Sign In</button></div>
+        <div id="header-user-btns" class="hidden items-center gap-2">
+          <button onclick="switchTab('account')" class="flex items-center gap-2 px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-left">
+            <div class="w-6 h-6 rounded-full bg-cyan-600 text-white text-[10px] font-bold flex items-center justify-center" id="user-avatar-init">U</div>
+            <div class="hidden lg:block leading-tight"><div id="user-chip-name" class="text-[11px] font-bold max-w-[120px] truncate"></div><div id="user-chip-username" class="text-[9px] font-mono text-slate-400"></div></div>
+          </button>
+          <button onclick="handleLogout()" class="px-2.5 py-2 text-xs font-semibold rounded-xl border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:text-rose-600">Log Out</button>
+        </div>
+      </div>
+    </div>
+    <div class="md:hidden px-4 pb-2.5">
+      <form onsubmit="handleHeaderSearch(event)" class="flex gap-2">
+        <input type="search" id="mobile-search-input" placeholder="Search bottled water, refills, dispensers..." class="flex-1 px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs">
+        <button type="submit" class="px-3.5 py-2 rounded-xl bg-cyan-600 text-white text-xs font-bold">Go</button>
+      </form>
+    </div>
+    <div class="border-t border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between gap-4 overflow-x-auto py-2 text-xs font-semibold whitespace-nowrap">
+        <div class="flex items-center gap-1 sm:gap-2">
+          <button data-nav="home" onclick="switchTab('home')" class="nav-pill px-3 py-1.5 rounded-lg">Home</button>
+          <button data-nav="shop-all" onclick="openShop('all')" class="nav-pill px-3 py-1.5 rounded-lg">Shop All</button>
+          <button data-nav="shop-bottled-water" onclick="openShop('bottled-water')" class="nav-pill px-3 py-1.5 rounded-lg">Bottled Water</button>
+          <button data-nav="shop-water-refills" onclick="openShop('water-refills')" class="nav-pill px-3 py-1.5 rounded-lg">Water Refills</button>
+          <button data-nav="shop-dispensers" onclick="openShop('dispensers')" class="nav-pill px-3 py-1.5 rounded-lg">Dispensers</button>
+          <button data-nav="shop-accessories" onclick="openShop('accessories')" class="nav-pill px-3 py-1.5 rounded-lg">Bottles &amp; Accessories</button>
+          <button data-nav="booking" onclick="switchTab('booking')" class="nav-pill px-3 py-1.5 rounded-lg text-cyan-700 dark:text-cyan-300">Book Refill Slot</button>
+          <button data-nav="track" onclick="switchTab('track')" class="nav-pill px-3 py-1.5 rounded-lg">Track Order</button>
+          <button data-nav="about" onclick="switchTab('about')" class="nav-pill px-3 py-1.5 rounded-lg">About</button>
+          <button data-nav="contact" onclick="switchTab('contact')" class="nav-pill px-3 py-1.5 rounded-lg">Contact</button>
+          <button data-nav="faq" onclick="switchTab('faq')" class="nav-pill px-3 py-1.5 rounded-lg">FAQ</button>
+        </div>
+        <div id="staff-nav-strip" class="staff-only role-hidden flex items-center gap-1 pl-3 border-l border-slate-200 dark:border-slate-700">
+          <button data-nav="admin" onclick="switchTab('admin')" class="nav-pill px-2.5 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-950/50 text-indigo-700 dark:text-indigo-300">Admin Dashboard</button>
+          <button data-nav="dispatch" onclick="switchTab('dispatch')" class="nav-pill px-2.5 py-1 rounded-lg">Dispatch Board</button>
+          <button data-nav="map" onclick="switchTab('map')" class="nav-pill px-2.5 py-1 rounded-lg">Fleet Map</button>
+          <button data-nav="outbox" onclick="switchTab('outbox')" class="nav-pill px-2.5 py-1 rounded-lg">Outbox (<span class="outbox-count">0</span>)</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 flex-1 space-y-8">
+    <!-- HOME -->
+    <section id="tab-home" class="space-y-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <div class="lg:col-span-8 rounded-3xl bg-gradient-to-br from-cyan-900 via-slate-900 to-slate-950 text-white p-6 sm:p-10 relative overflow-hidden shadow-xl border border-cyan-900/60 flex flex-col justify-between min-h-[300px]">
+          <div class="relative z-10 max-w-xl space-y-3">
+            <span id="hero-badge" class="inline-flex items-center px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-300 text-xs font-bold uppercase tracking-wider">NISU Water Official Marketplace</span>
+            <h1 id="hero-title" class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">Safe, Affordable Drinking Water Delivered Across NISU &amp; Estancia</h1>
+            <p id="hero-desc" class="text-xs sm:text-sm text-slate-300 leading-relaxed">Shop bottled water cases, 5-gallon purified/alkaline/mineral refills, hot &amp; cold dispensers, and insulated flasks—or lock an exclusive 1-hour refill slot directly on our dispatch schedule.</p>
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <button onclick="openShop('all')" class="px-5 py-3 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-extrabold text-xs shadow-lg">Shop Hydration Catalog →</button>
+              <button onclick="switchTab('booking')" class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs border border-white/20">Book Exclusive Refill Slot</button>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 pt-6 relative z-10">
+            <button onclick="setHeroSlide(0)" class="hero-dot w-6 h-1.5 rounded-full bg-cyan-400"></button>
+            <button onclick="setHeroSlide(1)" class="hero-dot w-3 h-1.5 rounded-full bg-white/30"></button>
+            <button onclick="setHeroSlide(2)" class="hero-dot w-3 h-1.5 rounded-full bg-white/30"></button>
+          </div>
+          <img src="nisu-logo.png" alt="NISU Logo" class="hidden sm:block absolute right-6 bottom-6 w-36 h-36 opacity-15 pointer-events-none" onerror="this.style.display='none'">
+        </div>
+        <div class="lg:col-span-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
+          <div onclick="openShop('bottled-water')" class="cursor-pointer rounded-3xl p-5 bg-gradient-to-br from-sky-600 to-cyan-700 text-white shadow-md hover:shadow-xl transition-all flex flex-col justify-between">
+            <div><span class="text-[10px] font-mono uppercase bg-white/20 px-2 py-0.5 rounded-full">Event &amp; Org Deals</span><h2 class="text-lg font-extrabold mt-2">Bulk Bottled Water Cases</h2><p class="text-xs text-cyan-100 mt-1">350 mL, 500 mL &amp; 1L packs starting at ₱150/case.</p></div>
+            <span class="text-xs font-bold mt-4">Shop Bottled Water →</span>
+          </div>
+          <div onclick="switchTab('booking')" class="cursor-pointer rounded-3xl p-5 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:border-cyan-500 transition-all flex flex-col justify-between">
+            <div><span class="text-[10px] font-mono uppercase bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300 px-2 py-0.5 rounded-full">Recurring &amp; Slots</span><h2 class="text-lg font-extrabold mt-2">Never Run Dry on Campus</h2><p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Schedule weekly refills or reserve an exclusive 1-hour multicab delivery window.</p></div>
+            <span class="text-xs font-bold text-cyan-600 dark:text-cyan-400 mt-4">Reserve Time Window →</span>
+          </div>
+        </div>
+      </div>
+      <div id="home-promos-strip" class="grid grid-cols-1 md:grid-cols-3 gap-3"></div>
+      <div class="space-y-4"><div class="flex justify-between"><div><h2 class="text-xl font-extrabold">Shop by Category</h2><p class="text-xs text-slate-500">Clean essentials for dorms, offices, households, and campus events.</p></div><button onclick="openShop('all')" class="text-xs font-bold text-cyan-600 hover:underline">View All →</button></div><div id="home-categories-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-4"></div></div>
+      <div class="space-y-4"><div class="flex justify-between"><div><h2 class="text-xl font-extrabold">Featured Products</h2><p class="text-xs text-slate-500">Top-rated drinking water refills, dispensers, and campus favorites.</p></div><button onclick="openShop('all')" class="text-xs font-bold text-cyan-600 hover:underline">Browse Shop →</button></div><div id="home-featured-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div></div>
+      <div class="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="space-y-2"><div class="w-10 h-10 rounded-2xl bg-cyan-100 dark:bg-cyan-950 text-cyan-700 flex items-center justify-center text-lg">🚚</div><h3 class="text-sm font-extrabold">Free NISU Campus Delivery</h3><p class="text-xs text-slate-500">Zero delivery fee inside NISU Main Campus &amp; orders ₱300+ in Estancia.</p></div>
+        <div class="space-y-2"><div class="w-10 h-10 rounded-2xl bg-emerald-100 dark:bg-emerald-950 text-emerald-700 flex items-center justify-center text-lg">💧</div><h3 class="text-sm font-extrabold">Multi-Stage RO + UV + Ozone</h3><p class="text-xs text-slate-500">Filtered, UV-sterilized, and sealed with tamper-evident hygiene caps.</p></div>
+        <div class="space-y-2"><div class="w-10 h-10 rounded-2xl bg-amber-100 dark:bg-amber-950 text-amber-700 flex items-center justify-center text-lg">⏱</div><h3 class="text-sm font-extrabold">Exclusive Slots &amp; Subscriptions</h3><p class="text-xs text-slate-500">Lock 1-hour windows (9 AM – 6 PM) or set weekly/monthly auto-deliveries.</p></div>
+      </div>
+      <div class="space-y-4"><div class="flex justify-between"><div><h2 class="text-xl font-extrabold">Hydration &amp; Water Safety Guides</h2><p class="text-xs text-slate-500">Tips for NISU students, households, and event organizers.</p></div><button onclick="switchTab('about')" class="text-xs font-bold text-cyan-600 hover:underline">About Our Quality →</button></div><div id="home-articles-grid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div></div>
+    </section>
+
+    <!-- SHOP -->
+    <section id="tab-shop" class="hidden space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+        <div><nav aria-label="Breadcrumb" class="text-[11px] text-slate-400 mb-1"><button onclick="switchTab('home')" class="hover:text-cyan-600">Home</button> / <span class="text-slate-700 dark:text-slate-200 font-semibold" id="shop-breadcrumb">Shop</span></nav><h1 id="shop-heading" class="text-2xl font-extrabold">All Hydration Products</h1><p id="shop-sub" class="text-xs text-slate-500 mt-0.5"></p></div>
+        <div class="flex items-center gap-2 flex-wrap"><span id="shop-result-count" class="text-xs font-mono text-slate-500"></span><select id="shop-sort" onchange="renderShopGrid()" class="px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-semibold"><option value="featured">Sort: Featured &amp; Relevance</option><option value="price-asc">Price: Low to High</option><option value="price-desc">Price: High to Low</option><option value="rating">Highest Rated</option></select></div>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <aside class="lg:col-span-3 space-y-5 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 h-fit">
+          <div class="flex justify-between"><h2 class="text-xs font-extrabold uppercase">Filters</h2><button onclick="resetShopFilters()" class="text-[11px] text-cyan-600 font-semibold hover:underline">Reset</button></div>
+          <div><h3 class="text-xs font-bold mb-2">Category</h3><div id="filter-categories" class="space-y-1.5 text-xs"></div></div>
+          <div><h3 class="text-xs font-bold mb-2">Price Range (₱)</h3><div class="grid grid-cols-2 gap-2"><input type="number" id="filter-min-price" min="0" placeholder="Min" oninput="renderShopGrid()" class="px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs font-mono"><input type="number" id="filter-max-price" min="0" placeholder="Max" oninput="renderShopGrid()" class="px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs font-mono"></div></div>
+          <div><h3 class="text-xs font-bold mb-2">Size / Volume</h3><select id="filter-size" onchange="renderShopGrid()" class="w-full px-2.5 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs"><option value="">All Sizes</option></select></div>
+          <div><h3 class="text-xs font-bold mb-2">Product Type</h3><select id="filter-type" onchange="renderShopGrid()" class="w-full px-2.5 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs"><option value="">All Types</option></select></div>
+          <div><h3 class="text-xs font-bold mb-2">Minimum Rating</h3><select id="filter-rating" onchange="renderShopGrid()" class="w-full px-2.5 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs"><option value="0">All Ratings</option><option value="4">4★ &amp; Up</option><option value="4.5">4.5★ &amp; Up</option></select></div>
+          <label class="flex items-center gap-2 text-xs cursor-pointer"><input type="checkbox" id="filter-instock" onchange="renderShopGrid()" class="w-4 h-4 accent-cyan-600"><span>In Stock Only</span></label>
+        </aside>
+        <div class="lg:col-span-9 space-y-4"><div id="shop-active-filters" class="flex flex-wrap gap-2"></div><div id="shop-products-grid" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4"></div></div>
+      </div>
+    </section>
+
+    <!-- PRODUCT DETAILS -->
+    <section id="tab-product" class="hidden space-y-8">
+      <nav aria-label="Breadcrumb" class="text-xs text-slate-500 flex items-center gap-1.5"><button onclick="switchTab('home')" class="hover:text-cyan-600">Home</button> / <button onclick="openShop('all')" class="hover:text-cyan-600">Shop</button> / <span id="pd-breadcrumb" class="font-semibold text-slate-900 dark:text-white"></span></nav>
+      <div id="product-detail-container" class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm"></div>
+      <div id="product-reviews-container" class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm space-y-6"></div>
+    </section>
+
+    <!-- CHECKOUT -->
+    <section id="tab-checkout" class="hidden space-y-6">
+      <div class="flex items-center justify-between"><div><h1 class="text-2xl font-extrabold">Checkout</h1><p class="text-xs text-slate-500">Confirm delivery details, schedule, and payment method.</p></div><button onclick="openShop('all')" class="text-xs font-bold text-cyan-600 hover:underline">← Continue Shopping</button></div>
+      <div id="checkout-container" class="grid grid-cols-1 lg:grid-cols-12 gap-6"></div>
+    </section>
+
+    <!-- ACCOUNT -->
+    <section id="tab-account" class="hidden space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div><h1 class="text-2xl font-extrabold">My Account</h1><p class="text-xs text-slate-500">Profile, saved addresses, wishlist, orders, and delivery subscriptions.</p></div>
+        <div class="flex flex-wrap gap-1.5 p-1 bg-slate-100 dark:bg-slate-800 rounded-xl text-xs font-semibold">
+          <button onclick="openAccountTab('orders')" data-acct="orders" class="acct-tab px-3 py-1.5 rounded-lg">Orders &amp; Refills</button>
+          <button onclick="openAccountTab('subscriptions')" data-acct="subscriptions" class="acct-tab px-3 py-1.5 rounded-lg">Subscriptions</button>
+          <button onclick="openAccountTab('wishlist')" data-acct="wishlist" class="acct-tab px-3 py-1.5 rounded-lg">Saved Products</button>
+          <button onclick="openAccountTab('profile')" data-acct="profile" class="acct-tab px-3 py-1.5 rounded-lg">Profile &amp; Addresses</button>
+          <button onclick="openAccountTab('notifications')" data-acct="notifications" class="acct-tab px-3 py-1.5 rounded-lg">Notifications</button>
+        </div>
+      </div>
+      <div id="account-panel" class="space-y-6"></div>
+    </section>
+
+    <!-- REFILL SLOT BOOKING -->
+    <section id="tab-booking" class="hidden space-y-6">
+      <div class="p-6 md:p-8 rounded-3xl bg-gradient-to-br from-cyan-900 via-slate-900 to-slate-950 text-white shadow-xl border border-cyan-950">
+        <div class="flex items-start gap-4">
+          <img src="nisu-logo.png" alt="NISU Logo" class="logo-img w-16 h-16 shrink-0" onerror="this.style.display='none'">
+          <div class="max-w-2xl"><span class="inline-flex px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-300 text-xs font-semibold mb-3">NISU WATERS · Exclusive Slot Booking</span><h1 class="text-2xl sm:text-3xl font-bold">Schedule Your Water Refill Delivery Window</h1><p class="text-xs sm:text-sm text-slate-300 mt-2">Exclusive refill booking for <strong class="text-cyan-300">NISU Main Campus</strong> and <strong class="text-cyan-300">Estancia, Iloilo</strong>.</p></div>
+        </div>
+      </div>
+      <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 md:p-8 shadow-sm">
+        <form id="booking-form" onsubmit="handleNewBooking(event)" class="space-y-6">
+          <div class="border-b border-slate-200 dark:border-slate-800 pb-3 flex justify-between items-center"><div><h2 class="text-base font-bold">Refill Reservation Form</h2><p class="text-xs text-slate-500">One exclusive delivery per date and time window.</p></div><span class="text-[11px] text-slate-400" id="booking-auth-hint"></span></div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div><label for="cust-type" class="block text-xs font-semibold mb-1">Profile</label><select id="cust-type" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"><option value="residential">Residential Refill / Student Dorm</option><option value="business">NISU Department / Commercial / Hospital</option></select></div>
+            <div><label for="cust-name" class="block text-xs font-semibold mb-1">Contact Name *</label><input type="text" id="cust-name" required maxlength="100" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"></div>
+            <div><label for="cust-phone" class="block text-xs font-semibold mb-1">Philippine Mobile *</label><input type="tel" id="cust-phone" required maxlength="20" placeholder="0917 234 8901" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm font-mono"></div>
+            <div><label for="cust-email" class="block text-xs font-semibold mb-1">Email (optional)</label><input type="email" id="cust-email" maxlength="120" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"></div>
+          </div>
+          <div class="space-y-3">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2"><label class="text-xs font-semibold">Choose Delivery Date &amp; Time Window *</label><div class="flex items-center gap-2"><label for="cust-date" class="text-xs text-slate-500">Date:</label><input type="date" id="cust-date" required onchange="onBookingDateChange()" class="px-3 py-1.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-mono"></div></div>
+            <div id="booking-slot-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3"></div>
+            <div id="slot-help" class="text-[11px] text-slate-400 flex items-center gap-2 flex-wrap"></div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700">
+            <div><label for="cust-product" class="block text-xs font-semibold mb-1">Water Product *</label><select id="cust-product" onchange="updateProductSummary()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-medium"></select><p id="cust-price-summary" class="text-[11px] font-mono text-cyan-700 dark:text-cyan-400 font-semibold mt-1.5"></p></div>
+            <div><label for="cust-count" class="block text-xs font-semibold mb-1">Quantity *</label><div class="flex items-center gap-3"><button type="button" onclick="adjustCount(-1)" class="w-9 h-9 rounded-xl bg-white dark:bg-slate-700 border font-bold">-</button><input type="number" id="cust-count" min="1" max="50" value="4" oninput="updateProductSummary()" class="w-16 text-center py-1.5 rounded-xl border font-mono font-bold bg-white dark:bg-slate-800"><button type="button" onclick="adjustCount(1)" class="w-9 h-9 rounded-xl bg-white dark:bg-slate-700 border font-bold">+</button><span id="cust-unit-label" class="text-xs text-slate-500">jug(s)</span></div></div>
+            <div class="md:col-span-2"><label for="cust-quick-loc" class="block text-xs font-semibold mb-1">Quick Select Location</label><select id="cust-quick-loc" onchange="applyQuickLocation(this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs"><option value="">— Use saved address / type below —</option><option value="NISU Main Campus, Fisheries Wing, Estancia, Iloilo">NISU College of Fisheries (CFAS)</option><option value="NISU Main Campus, Admin Bldg, J.T. Reyes Ave, Estancia, Iloilo">NISU Admin Building</option><option value="NISU Main Campus, CICS Building, Estancia, Iloilo">NISU CICS Building</option><option value="Rizal Street, Poblacion, Estancia, Iloilo">Estancia Municipal Hall</option><option value="Zone 1, Poblacion, Estancia, Iloilo">Poblacion Zone 1</option><option value="Barangay Pa-on, Estancia, Iloilo">Barangay Pa-on</option></select></div>
+          </div>
+          <div><label for="cust-address" class="block text-xs font-semibold mb-1">Street / Campus Address *</label><input type="text" id="cust-address" required maxlength="200" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"></div>
+          <div><label for="cust-notes" class="block text-xs font-semibold mb-1">Delivery Notes</label><textarea id="cust-notes" rows="2" maxlength="500" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm resize-none"></textarea></div>
+          <div class="flex justify-end"><button type="submit" id="btn-booking-submit" class="px-6 py-3 rounded-xl bg-cyan-600 hover:bg-cyan-700 text-white font-bold text-sm shadow-md">Lock Delivery Slot &amp; Schedule →</button></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- TRACK -->
+    <section id="tab-track" class="hidden space-y-6">
+      <div class="p-6 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
+        <div><h1 id="track-title" class="text-xl font-extrabold">Order &amp; Refill Tracking</h1><p id="track-sub" class="text-xs text-slate-500">Look up an order (NWO-XXXXX) or refill slot booking (NW-XXXXX).</p></div>
+        <form onsubmit="lookupReference(event)" class="grid grid-cols-1 sm:grid-cols-12 gap-2 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
+          <input type="text" id="lookup-ref" placeholder="Reference ID (e.g. NWO-12345 or NW-94210)" class="sm:col-span-6 px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-mono">
+          <input type="text" id="lookup-phone4" maxlength="4" placeholder="Last 4 digits of phone (if guest)" class="sm:col-span-4 px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-mono">
+          <button type="submit" class="sm:col-span-2 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-cyan-600 text-white font-bold text-xs">Track Ref</button>
+        </form>
+        <div id="lookup-result" class="hidden"></div>
+        <div id="track-logged-section" class="space-y-4 pt-2 border-t border-slate-200 dark:border-slate-800">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2"><h2 class="text-sm font-bold">Your Refill Slot Bookings</h2><input type="search" id="track-query" oninput="renderTrack()" placeholder="Filter by ID, name or phone" class="px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs w-full sm:w-64"></div>
+          <div id="track-result" class="space-y-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT, CONTACT, FAQ, PRIVACY, TERMS -->
+    <section id="tab-about" class="hidden"><div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 sm:p-10 space-y-6 shadow-sm"><span class="px-3 py-1 rounded-full bg-cyan-100 dark:bg-cyan-950 text-cyan-800 text-xs font-bold">About NISU Water</span><h1 class="text-2xl sm:text-3xl font-extrabold">Safe, Affordable Drinking Water for NISU &amp; Estancia</h1><p class="text-sm text-slate-600 dark:text-slate-300 max-w-3xl">NISU Water serves Northern Iloilo State University students, faculty, offices, households, and organizations across Estancia, Iloilo.</p><div class="grid grid-cols-1 md:grid-cols-3 gap-4"><div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700"><h2 class="text-sm font-bold">21-Stage Purification</h2><p class="text-xs text-slate-500 mt-1">RO, carbon, UV light sterilization, and ozone sanitization.</p></div><div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700"><h2 class="text-sm font-bold">Hours &amp; Coverage</h2><p class="text-xs text-slate-500 mt-1">Daily 8:00 AM – 6:00 PM across NISU Main Campus &amp; Estancia.</p></div><div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700"><h2 class="text-sm font-bold">Depot</h2><p class="text-xs text-slate-500 mt-1">J.T. Reyes Ave, NISU Main Campus, Estancia, Iloilo</p></div></div><div class="pt-4 border-t border-slate-200 dark:border-slate-800 space-y-3"><h2 class="text-lg font-extrabold">Hydration &amp; Water Safety Articles</h2><div id="about-articles-grid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div></div></div></section>
+    <section id="tab-contact" class="hidden"><div class="grid grid-cols-1 lg:grid-cols-12 gap-6"><div class="lg:col-span-5 bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 space-y-3 text-xs"><h1 class="text-2xl font-extrabold">Contact NISU Water</h1><div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/60"><strong>Depot:</strong> J.T. Reyes Ave, NISU Main Campus, Estancia, Iloilo</div><div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/60"><strong>Hotline:</strong> <span data-cfg="hotline" class="font-mono text-cyan-600">+63 917 000 0000</span></div><div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/60"><strong>Email:</strong> orders@nisuwater.ph</div></div><div class="lg:col-span-7 bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8"><h2 class="text-lg font-bold mb-4">Send Us a Message</h2><form onsubmit="handleContactSubmit(event)" class="space-y-4"><div class="grid grid-cols-1 sm:grid-cols-2 gap-4"><input type="text" id="contact-name" required placeholder="Your Name *" class="px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"><input type="email" id="contact-email" required placeholder="Email *" class="px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"></div><div class="grid grid-cols-1 sm:grid-cols-2 gap-4"><input type="tel" id="contact-phone" placeholder="Mobile (09XXXXXXXXX)" class="px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm font-mono"><input type="text" id="contact-subject" required placeholder="Subject *" class="px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"></div><textarea id="contact-message" rows="4" required placeholder="Message *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"></textarea><button type="submit" class="px-6 py-3 rounded-xl bg-cyan-600 text-white font-bold text-xs">Send Inquiry</button></form></div></div></section>
+    <section id="tab-faq" class="hidden"><div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 space-y-4"><h1 class="text-2xl font-extrabold">Frequently Asked Questions</h1><div id="faq-accordion" class="space-y-3 pt-2"></div></div></section>
+    <section id="tab-privacy" class="hidden"><div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 space-y-4 text-xs leading-relaxed text-slate-600 dark:text-slate-300"><h1 class="text-2xl font-extrabold text-slate-900 dark:text-white">Privacy Policy</h1><p>NISU Water collects your name, username, mobile number, email, and address solely to fulfill water orders, refill bookings, subscriptions, and delivery notices in compliance with the Philippine Data Privacy Act of 2012 (RA 10173).</p></div></section>
+    <section id="tab-terms" class="hidden"><div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 space-y-4 text-xs leading-relaxed text-slate-600 dark:text-slate-300"><h1 class="text-2xl font-extrabold text-slate-900 dark:text-white">Terms &amp; Conditions</h1><p>Exclusive refill delivery windows allow one booking per date and slot. Cancellations or reschedules must be made at least 2 hours prior to the window start time. Tampered or damaged seals reported upon delivery are replaced free of charge.</p></div></section>
+
+    <!-- ADMIN, DISPATCH, MAP, OUTBOX -->
+    <section id="tab-admin" class="hidden space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <div><h1 class="text-2xl font-extrabold">NISU Water Admin Dashboard</h1><p class="text-xs text-slate-500">Manage products, inventory, promotions, orders, customers, inquiries, and reports.</p></div>
+        <div class="flex flex-wrap gap-1.5 p-1 bg-slate-100 dark:bg-slate-800 rounded-xl text-xs font-semibold">
+          <button onclick="openAdminTab('reports')" data-adm="reports" class="adm-tab px-3 py-1.5 rounded-lg">Sales &amp; Reports</button>
+          <button onclick="openAdminTab('orders')" data-adm="orders" class="adm-tab px-3 py-1.5 rounded-lg">E-Commerce Orders</button>
+          <button onclick="openAdminTab('products')" data-adm="products" class="adm-tab px-3 py-1.5 rounded-lg">Products &amp; Stock</button>
+          <button onclick="openAdminTab('promos')" data-adm="promos" class="adm-tab px-3 py-1.5 rounded-lg">Promotions</button>
+          <button onclick="openAdminTab('customers')" data-adm="customers" class="adm-tab px-3 py-1.5 rounded-lg">Customers &amp; Inquiries</button>
+        </div>
+      </div>
+      <div id="admin-panel" class="space-y-6"></div>
+    </section>
+
+    <section id="tab-dispatch" class="hidden space-y-6">
+      <div class="p-6 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div><h1 class="text-xl font-bold">NISU Operations Dispatch Board</h1><p class="text-xs text-slate-500">Drag a scheduled card to an open window to reschedule it.</p></div>
+        <div class="flex items-center gap-3"><label for="dispatch-date-filter" class="text-xs font-semibold text-slate-500">Date:</label><input type="date" id="dispatch-date-filter" onchange="onDispatchDateChange(this.value)" class="px-3 py-1.5 rounded-xl border bg-white dark:bg-slate-800 text-xs font-mono"></div>
+      </div>
+      <div id="dispatch-stats" class="grid grid-cols-2 md:grid-cols-6 gap-3"></div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-5 gap-3.5" id="kanban-columns"></div>
+    </section>
+
+    <section id="tab-map" class="hidden space-y-6">
+      <div class="p-6 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div><h1 class="text-xl font-bold">NISU Campus &amp; Estancia Route Map</h1><p class="text-xs text-slate-500">Schematic route sequenced by time window from the NISU depot.</p></div>
+        <div class="flex items-center gap-2"><input type="date" id="map-date-filter" onchange="renderFleetMap()" class="px-3 py-1.5 rounded-xl border bg-white dark:bg-slate-800 text-xs font-mono"><button id="btn-toggle-sim" onclick="toggleMulticabSimulation()" class="px-4 py-2 rounded-xl text-xs font-bold text-white bg-amber-500 flex items-center gap-1.5"><span id="sim-icon">▶</span><span id="sim-text">Simulate Multicab Run</span></button></div>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <div class="lg:col-span-8 rounded-2xl bg-slate-900 border border-slate-800 h-[500px] relative overflow-hidden"><div id="map-canvas" class="relative w-full h-full bg-[#0b1329] select-none"></div></div>
+        <div class="lg:col-span-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 h-[500px] overflow-y-auto space-y-3"><h2 class="text-xs font-bold uppercase text-slate-500">Waypoints Sequence</h2><div id="waypoints-list" class="space-y-2 text-xs"></div></div>
+      </div>
+    </section>
+
+    <section id="tab-outbox" class="hidden space-y-6">
+      <div class="p-6 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div><h1 id="outbox-title" class="text-xl font-bold">Automated SMS &amp; Email Outbox</h1><p id="outbox-sub" class="text-xs text-slate-500">Confirmations, reminders and delivery updates.</p></div>
+        <div class="flex items-center gap-2 flex-wrap">
+          <div id="outbox-filter-bar" class="staff-only role-hidden flex items-center gap-1 p-1 bg-slate-100 dark:bg-slate-800 rounded-xl text-[11px] font-semibold">
+            <button type="button" data-outbox-filter="all" onclick="setOutboxFilter('all')" class="outbox-filter-btn px-2.5 py-1 rounded-lg bg-white dark:bg-slate-700 text-cyan-700 shadow-sm">All</button>
+            <button type="button" data-outbox-filter="customer" onclick="setOutboxFilter('customer')" class="outbox-filter-btn px-2.5 py-1 rounded-lg text-slate-600 dark:text-slate-400">Customers</button>
+            <button type="button" data-outbox-filter="admin" onclick="setOutboxFilter('admin')" class="outbox-filter-btn px-2.5 py-1 rounded-lg text-slate-600 dark:text-slate-400">Admin / Mine</button>
+          </div>
+          <button onclick="triggerReminders()" class="staff-only role-hidden px-3.5 py-2 text-xs font-semibold rounded-xl bg-cyan-600 text-white">Send 24h Reminders (Tomorrow)</button>
+        </div>
+      </div>
+      <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 divide-y divide-slate-100 dark:divide-slate-800" id="outbox-list"></div>
+    </section>
+  </main>
+
+  <footer class="mt-auto border-t border-slate-200 dark:border-slate-800 py-8 bg-white dark:bg-slate-900 text-xs text-slate-500 dark:text-slate-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pb-6 border-b border-slate-100 dark:border-slate-800">
+      <div class="space-y-2"><div class="flex items-center gap-2"><img src="nisu-logo.png" alt="NISU Logo" class="logo-img w-7 h-7" onerror="this.style.display='none'"><span class="font-extrabold text-slate-900 dark:text-white text-sm">NISU Water</span></div><p>Safe, affordable bottled water, 5-gallon water refills, dispensers, and hydration accessories for NISU Main Campus &amp; Estancia, Iloilo.</p></div>
+      <div class="space-y-1"><h3 class="font-bold text-slate-900 dark:text-white uppercase text-[11px]">Shop</h3><ul class="space-y-1"><li><button onclick="openShop('bottled-water')" class="hover:text-cyan-600">Bottled Water</button></li><li><button onclick="openShop('water-refills')" class="hover:text-cyan-600">Water Refills</button></li><li><button onclick="openShop('dispensers')" class="hover:text-cyan-600">Dispensers</button></li><li><button onclick="openShop('accessories')" class="hover:text-cyan-600">Bottles &amp; Accessories</button></li></ul></div>
+      <div class="space-y-1"><h3 class="font-bold text-slate-900 dark:text-white uppercase text-[11px]">Services</h3><ul class="space-y-1"><li><button onclick="switchTab('booking')" class="hover:text-cyan-600">Book Refill Slot</button></li><li><button onclick="switchTab('track')" class="hover:text-cyan-600">Track Order</button></li><li><button onclick="openAccountTab('subscriptions')" class="hover:text-cyan-600">Subscriptions</button></li><li><button onclick="switchTab('faq')" class="hover:text-cyan-600">FAQ</button></li></ul></div>
+      <div class="space-y-1"><h3 class="font-bold text-slate-900 dark:text-white uppercase text-[11px]">Company</h3><ul class="space-y-1"><li><button onclick="switchTab('about')" class="hover:text-cyan-600">About</button></li><li><button onclick="switchTab('contact')" class="hover:text-cyan-600">Contact</button></li><li><button onclick="switchTab('privacy')" class="hover:text-cyan-600">Privacy Policy</button></li><li><button onclick="switchTab('terms')" class="hover:text-cyan-600">Terms &amp; Conditions</button></li><li><a href="/sitemap.xml" target="_blank" class="hover:text-cyan-600">XML Sitemap</a></li></ul></div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-5 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div><strong class="text-slate-800 dark:text-slate-200">NISU Water · Estancia, Iloilo</strong> · Hotline: <span data-cfg="hotline" class="font-mono">+63 917 000 0000</span></div>
+      <div class="flex items-center gap-4"><button onclick="openPolicy(event)" class="hover:text-cyan-600 text-[11px]">Policy</button><button onclick="resetDemoData()" class="admin-only role-hidden hover:text-rose-600 text-[11px]">Reset Demo Data</button></div>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div id="cart-drawer" class="hidden fixed inset-0 z-[75] bg-slate-950/60 backdrop-blur-sm justify-end">
+    <div class="w-full max-w-md bg-white dark:bg-slate-900 h-full flex flex-col shadow-2xl border-l border-slate-200 dark:border-slate-800">
+      <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between"><div><h2 class="text-base font-extrabold">Shopping Cart</h2><p class="text-[11px] text-slate-400">Free delivery inside NISU Main Campus &amp; orders ₱300+</p></div><button onclick="closeCartDrawer()" class="p-2 rounded-lg text-slate-500">✕</button></div>
+      <div id="cart-drawer-items" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+      <div id="cart-drawer-summary" class="p-5 border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950/50 space-y-3"></div>
+    </div>
+  </div>
+
+  <!-- AUTH MODAL -->
+  <div id="auth-modal" class="hidden fixed inset-0 z-[80] bg-slate-950/75 backdrop-blur-sm items-center justify-center p-4 overflow-y-auto">
+    <div class="w-full max-w-2xl my-auto bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-2xl p-6 md:p-8 relative">
+      <button type="button" onclick="closeAuthModal()" class="absolute top-4 right-4 p-2 rounded-lg text-slate-500">✕</button>
+      <div class="flex items-center gap-3 mb-4"><img src="nisu-logo.png" alt="NISU Logo" class="logo-img w-11 h-11" onerror="this.style.display='none'"><div><h2 class="text-lg font-extrabold">NISU Water Account</h2><p class="text-xs text-slate-500">First account registered automatically becomes the System Admin.</p></div></div>
+      <div class="grid grid-cols-2 gap-1 p-1 bg-slate-100 dark:bg-slate-800 rounded-xl mb-5">
+        <button type="button" id="auth-tab-login" onclick="showAuthMode('login')" class="py-2 text-xs font-bold rounded-lg bg-white dark:bg-slate-700 text-cyan-700 shadow-sm">Log In</button>
+        <button type="button" id="auth-tab-register" onclick="showAuthMode('register')" class="py-2 text-xs font-bold rounded-lg text-slate-600 dark:text-slate-400">Create Account</button>
+      </div>
+      <form id="login-form" onsubmit="handleLogin(event)" class="space-y-4">
+        <div id="login-error" role="alert" class="hidden p-3 rounded-xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 text-xs text-rose-700"></div>
+        <div><label for="login-username" class="block text-xs font-semibold mb-1">Username *</label><input type="text" id="login-username" required autocomplete="username" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"></div>
+        <div><label for="login-password" class="block text-xs font-semibold mb-1">Password *</label><div class="relative"><input type="password" id="login-password" required autocomplete="current-password" class="w-full pl-3.5 pr-11 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"><button type="button" onclick="togglePw('login-password', this)" class="absolute inset-y-0 right-0 px-3 text-slate-500"><svg class="eye-open w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg><svg class="eye-closed w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg></button></div></div>
+        <button type="submit" id="btn-login-submit" class="w-full py-3 rounded-xl bg-cyan-600 text-white font-bold text-sm">Log In</button>
+      </form>
+      <form id="register-form" onsubmit="handleRegister(event)" class="hidden space-y-4 max-h-[65vh] overflow-y-auto pr-1" novalidate>
+        <div id="register-error" role="alert" class="hidden p-3 rounded-xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 text-xs text-rose-700"></div>
+        <div><label for="reg-username" class="block text-xs font-semibold mb-1">Username *</label><input type="text" id="reg-username" maxlength="20" placeholder="4–20 letters, numbers, . or _" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"></div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div><label for="reg-first" class="block text-xs font-semibold mb-1">First Name *</label><input type="text" id="reg-first" maxlength="40" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"></div>
+          <div><label for="reg-middle" class="block text-xs font-semibold mb-1">Middle</label><input type="text" id="reg-middle" maxlength="40" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"></div>
+          <div><label for="reg-last" class="block text-xs font-semibold mb-1">Last Name *</label><input type="text" id="reg-last" maxlength="40" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"></div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div><label for="reg-email" class="block text-xs font-semibold mb-1">Email *</label><input type="email" id="reg-email" maxlength="120" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"></div>
+          <div><label for="reg-contact" class="block text-xs font-semibold mb-1">Mobile * (09XXXXXXXXX)</label><input type="tel" id="reg-contact" inputmode="numeric" maxlength="11" placeholder="09XXXXXXXXX" oninput="sanitizeDigits(this)" onkeydown="blockNonDigitKeys(event)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm font-mono"></div>
+        </div>
+        <div>
+          <label for="reg-address" class="block text-xs font-semibold mb-1">Address *</label>
+          <select id="reg-address" onchange="onRegAddressChange()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm">
+            <option value="">— Select your address —</option>
+            <optgroup label="NISU Campuses"><option>NISU Main Campus, Estancia, Iloilo</option><option>NISU Batad Campus, Batad, Iloilo</option><option>NISU Concepcion Campus, Concepcion, Iloilo</option></optgroup>
+            <optgroup label="Estancia, Iloilo"><option>Poblacion Zone 1, Estancia, Iloilo</option><option>Poblacion Zone 2, Estancia, Iloilo</option><option>Poblacion Zone 3, Estancia, Iloilo</option><option>Barangay Pa-on, Estancia, Iloilo</option><option>Barangay Tacbuyan, Estancia, Iloilo</option><option>Barangay Bulaqueña, Estancia, Iloilo</option><option>Barangay San Roque, Estancia, Iloilo</option><option>Barangay Lumbia, Estancia, Iloilo</option></optgroup>
+            <option value="__others__">Others (type your address)</option>
+          </select>
+          <input type="text" id="reg-address-other" maxlength="150" placeholder="Street, Barangay, Municipality, Province" class="hidden mt-2 w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm">
+        </div>
+        <div>
+          <label for="reg-password" class="block text-xs font-semibold mb-1">Password *</label>
+          <div class="relative"><input type="password" id="reg-password" maxlength="72" oninput="updatePasswordStrength(); checkPasswordMatch()" class="w-full pl-3.5 pr-11 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"><button type="button" onclick="togglePw('reg-password', this)" class="absolute inset-y-0 right-0 px-3 text-slate-500"><svg class="eye-open w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg><svg class="eye-closed w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg></button></div>
+          <div class="mt-2">
+            <div class="flex gap-1" id="strength-bars"><div class="strength-seg h-1.5 flex-1 rounded-full bg-slate-200 dark:bg-slate-700"></div><div class="strength-seg h-1.5 flex-1 rounded-full bg-slate-200 dark:bg-slate-700"></div><div class="strength-seg h-1.5 flex-1 rounded-full bg-slate-200 dark:bg-slate-700"></div><div class="strength-seg h-1.5 flex-1 rounded-full bg-slate-200 dark:bg-slate-700"></div><div class="strength-seg h-1.5 flex-1 rounded-full bg-slate-200 dark:bg-slate-700"></div></div>
+            <div class="flex justify-between mt-1"><span class="text-[11px] text-slate-500">Password strength</span><span id="strength-label" class="text-[11px] font-bold text-slate-400">—</span></div>
+            <ul class="mt-1 grid grid-cols-2 gap-1 text-[11px]" id="strength-checklist"><li data-rule="len" class="text-slate-400"><span class="mark inline-block w-4">○</span>8+ chars</li><li data-rule="upper" class="text-slate-400"><span class="mark inline-block w-4">○</span>Uppercase</li><li data-rule="lower" class="text-slate-400"><span class="mark inline-block w-4">○</span>Lowercase</li><li data-rule="num" class="text-slate-400"><span class="mark inline-block w-4">○</span>Number</li><li data-rule="sym" class="text-slate-400"><span class="mark inline-block w-4">○</span>Symbol</li></ul>
+          </div>
+        </div>
+        <div><label for="reg-confirm" class="block text-xs font-semibold mb-1">Confirm Password *</label><input type="password" id="reg-confirm" maxlength="72" oninput="checkPasswordMatch()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"><p id="match-msg" class="text-[11px] mt-1 h-4"></p></div>
+        <label class="flex items-start gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 text-xs cursor-pointer"><input type="checkbox" id="reg-agree" class="mt-0.5 w-4 h-4 accent-cyan-600"><span>I agree to the <button type="button" onclick="openPolicy(event)" class="text-cyan-600 font-semibold underline">Terms, Privacy &amp; Delivery Policy</button>.</span></label>
+        <button type="submit" id="btn-reg-submit" class="w-full py-3 rounded-xl bg-cyan-600 text-white font-bold text-sm">Create Account</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- POLICY MODAL -->
+  <div id="policy-modal" class="hidden fixed inset-0 z-[85] bg-slate-950/70 backdrop-blur-sm items-center justify-center p-4">
+    <div class="w-full max-w-2xl max-h-[88vh] flex flex-col bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-2xl">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 dark:border-slate-800"><h3 class="text-base font-bold">Terms, Privacy &amp; Delivery Policy</h3><button type="button" onclick="closePolicy()" class="p-2 rounded-lg text-slate-500">✕</button></div>
+      <div class="px-6 py-4 overflow-y-auto text-xs leading-relaxed text-slate-600 dark:text-slate-300 space-y-3">
+        <p><strong>1. Acceptance:</strong> Using NISU Water constitutes agreement to these terms.</p>
+        <p><strong>2. Data Privacy:</strong> Information is used solely for water orders, refill scheduling, and notifications under RA 10173.</p>
+        <p><strong>3. Exclusive Slots:</strong> Each date &amp; time window holds 1 delivery. Changes lock 2 hours prior.</p>
+      </div>
+      <div class="flex justify-end gap-2 px-6 py-4 border-t border-slate-200 dark:border-slate-800"><button type="button" onclick="closePolicy()" class="px-4 py-2 rounded-xl text-xs border">Close</button><button type="button" onclick="acceptPolicy()" class="px-4 py-2 rounded-xl text-xs font-bold text-white bg-cyan-600">I Agree</button></div>
+    </div>
+  </div>
+
+<script>
+// Optional: set REMOTE_API_URL to your PHP/MySQL server (e.g. 'https://api.yourdomain.com/index.php')
+// Leave empty '' to run 100% standalone on Netlify using built-in browser persistence.
+const REMOTE_API_URL = '';
+
+/* =====================================================================
+   STANDALONE NETLIFY LOCAL DATA ENGINE (mirrors PHP + MySQL API 1:1)
+   ===================================================================== */
+const SLOTS = [
+  {id:'slot-0900',label:'09:00 AM – 10:00 AM',start:'09:00:00',end:'10:00:00'},
+  {id:'slot-1000',label:'10:00 AM – 11:00 AM',start:'10:00:00',end:'11:00:00'},
+  {id:'slot-1100',label:'11:00 AM – 12:00 PM',start:'11:00:00',end:'12:00:00'},
+  {id:'slot-1200',label:'12:00 PM – 01:00 PM',start:'12:00:00',end:'13:00:00'},
+  {id:'slot-1300',label:'01:00 PM – 02:00 PM',start:'13:00:00',end:'14:00:00'},
+  {id:'slot-1400',label:'02:00 PM – 03:00 PM',start:'14:00:00',end:'15:00:00'},
+  {id:'slot-1500',label:'03:00 PM – 04:00 PM',start:'15:00:00',end:'16:00:00'},
+  {id:'slot-1600',label:'04:00 PM – 05:00 PM',start:'16:00:00',end:'17:00:00'},
+  {id:'slot-1700',label:'05:00 PM – 06:00 PM',start:'17:00:00',end:'18:00:00'}
+];
+const ZONE_COORDS = {fisheries:[26,32],'admin bldg':[47,44],academic:[60,36],cics:[38,58],dormitory:[36,60],sports:[68,54],'rizal street':[30,64],'fish port':[16,74],'zone 1':[34,72],'zone 2':[24,70],'zone 3':[46,76],'zone 4':[56,72],'pa-on':[78,28],tacbuyan:[84,60],'bulaqueña':[70,74],'san roque':[60,84],lumbia:[88,42],'daan banua':[12,50],'main campus':[44,48]};
+
+const nwEngine = (() => {
+  const KEY = 'nw_netlify_db_v1';
+  const todayStr = (offset=0) => { const d=new Date(); d.setDate(d.getDate()+offset); return d.toISOString().slice(0,10); };
+  const coordsFor = addr => { const a=addr.toLowerCase(); for(const[k,v] of Object.entries(ZONE_COORDS)) if(a.includes(k)) return v; return [30+(addr.length*7)%45, 25+(addr.length*11)%50]; };
+  const seed = () => ({
+    users: [], sessionId: null,
+    products: [
+      {id:'purified-5gal',product_id:'purified-5gal',name:'Purified Water (5-Gallon Refill)',shop_category:'water-refills',category:'5-Gallon Water Refills',product_type:'Refill',size_label:'5-Gallon',brand:'NISU Pure',unit:'jug',price:25,compare_price:30,stock_qty:250,featured:true,is_active:true,description:'18.9L reverse-osmosis, UV-sterilized, and ozonated drinking water refill.',visual_type:'jug-round',accent:'#0891b2'},
+      {id:'mineral-5gal',product_id:'mineral-5gal',name:'Mineral Water (5-Gallon Refill)',shop_category:'water-refills',category:'5-Gallon Water Refills',product_type:'Refill',size_label:'5-Gallon',brand:'NISU Mineral+',unit:'jug',price:30,compare_price:null,stock_qty:180,featured:true,is_active:true,description:'Balanced essential minerals for crisp, refreshing daily hydration.',visual_type:'jug-round',accent:'#0284c7'},
+      {id:'alkaline-5gal',product_id:'alkaline-5gal',name:'Alkaline Water (5-Gallon Refill)',shop_category:'water-refills',category:'5-Gallon Water Refills',product_type:'Refill',size_label:'5-Gallon',brand:'NISU pH8.5',unit:'jug',price:35,compare_price:45,stock_qty:140,featured:true,is_active:true,description:'High-pH (8.5–9.0) ionized alkaline refill for athletes and active students.',visual_type:'jug-slim',accent:'#0d9488'},
+      {id:'distilled-5gal',product_id:'distilled-5gal',name:'Distilled Water (5-Gallon Refill)',shop_category:'water-refills',category:'5-Gallon Water Refills',product_type:'Refill',size_label:'5-Gallon',brand:'NISU LabGrade',unit:'jug',price:35,compare_price:null,stock_qty:95,featured:false,is_active:true,description:'Ultra-pure steam-distilled water for infants, clinics, and labs.',visual_type:'jug-round',accent:'#6366f1'},
+      {id:'new-5gal-slim',product_id:'new-5gal-slim',name:'New 5-Gal Slim Dispenser Jug + Purified',shop_category:'accessories',category:'New Containers (With Water)',product_type:'Reusable Bottle',size_label:'5-Gallon',brand:'NISU Containers',unit:'container',price:180,compare_price:210,stock_qty:60,featured:true,is_active:true,description:'BPA-free slim container with faucet, pre-filled with Purified Water.',visual_type:'jug-slim',accent:'#06b6d4'},
+      {id:'new-5gal-round',product_id:'new-5gal-round',name:'New 5-Gal Round Gallon + Purified',shop_category:'accessories',category:'New Containers (With Water)',product_type:'Reusable Bottle',size_label:'5-Gallon',brand:'NISU Containers',unit:'container',price:200,compare_price:230,stock_qty:55,featured:false,is_active:true,description:'Heavy-duty round 5-gallon container pre-filled with Purified Water.',visual_type:'jug-round',accent:'#0284c7'},
+      {id:'case-350ml',product_id:'case-350ml',name:'Bottled Purified Water (350 mL × 24 Case)',shop_category:'bottled-water',category:'Bottled Water Cases',product_type:'Bottled Case',size_label:'350 mL',brand:'NISU Pure',unit:'case',price:150,compare_price:175,stock_qty:120,featured:true,is_active:true,description:'24-pack of 350 mL sealed bottles for seminars and meetings.',visual_type:'case-bottle',accent:'#0ea5e9'},
+      {id:'case-500ml',product_id:'case-500ml',name:'Bottled Purified Water (500 mL × 24 Case)',shop_category:'bottled-water',category:'Bottled Water Cases',product_type:'Bottled Case',size_label:'500 mL',brand:'NISU Pure',unit:'case',price:180,compare_price:210,stock_qty:140,featured:true,is_active:true,description:'24 × 500 mL case for sports tournaments and daily campus hydration.',visual_type:'case-bottle',accent:'#0891b2'},
+      {id:'case-1l',product_id:'case-1l',name:'Bottled Purified Water (1 Liter × 12 Case)',shop_category:'bottled-water',category:'Bottled Water Cases',product_type:'Bottled Case',size_label:'1 Liter',brand:'NISU Pure',unit:'case',price:190,compare_price:null,stock_qty:85,featured:false,is_active:true,description:'12 × 1L family and office pack with tamper-evident caps.',visual_type:'case-bottle',accent:'#0369a1'},
+      {id:'case-6l-gal',product_id:'case-6l-gal',name:'Purified Drinking Water (6 Liter × 2 Pack)',shop_category:'bottled-water',category:'Bottled Water Cases',product_type:'Bottled Case',size_label:'6 Liter',brand:'NISU Pure',unit:'pack',price:120,compare_price:null,stock_qty:70,featured:false,is_active:true,description:'Twin 6-liter handle jugs for boarding houses and outings.',visual_type:'case-bottle',accent:'#0e7490'},
+      {id:'disp-tabletop',product_id:'disp-tabletop',name:'Compact Tabletop Hot & Cold Water Dispenser',shop_category:'dispensers',category:'Dispensers',product_type:'Dispenser',size_label:'Tabletop',brand:'NISU HomeGear',unit:'unit',price:1950,compare_price:2350,stock_qty:18,featured:true,is_active:true,description:'Dorm & office tabletop dispenser with child-safety hot water lock.',visual_type:'dispenser',accent:'#334155'},
+      {id:'disp-freestand',product_id:'disp-freestand',name:'Freestanding Hot & Cold Dispenser + 1 Free Refill',shop_category:'dispensers',category:'Dispensers',product_type:'Dispenser',size_label:'Floor Standing',brand:'NISU HomeGear',unit:'unit',price:4290,compare_price:4800,stock_qty:12,featured:true,is_active:true,description:'Freestanding dispenser with cabinet plus 1 free 5-gallon refill.',visual_type:'dispenser',accent:'#1e293b'},
+      {id:'disp-usbpump',product_id:'disp-usbpump',name:'USB Rechargeable Automatic Jug Pump',shop_category:'dispensers',category:'Dispensers',product_type:'Dispenser',size_label:'Universal Fit',brand:'NISU SmartFlow',unit:'unit',price:260,compare_price:320,stock_qty:45,featured:true,is_active:true,description:'One-touch USB-C electric pump fitting standard 5-gallon jugs.',visual_type:'pump',accent:'#0f172a'},
+      {id:'acc-flask-1l',product_id:'acc-flask-1l',name:'NISU Insulated Stainless Tumbler (1 Liter)',shop_category:'accessories',category:'Bottles and Accessories',product_type:'Reusable Bottle',size_label:'1 Liter',brand:'NISU Gear',unit:'piece',price:450,compare_price:550,stock_qty:40,featured:true,is_active:true,description:'Vacuum-insulated 304 stainless steel bottle keeping water cold for 24h.',visual_type:'tumbler',accent:'#0891b2'},
+      {id:'acc-jug-carrier',product_id:'acc-jug-carrier',name:'Ergonomic 5-Gallon Jug Handle & Cap Pack',shop_category:'accessories',category:'Bottles and Accessories',product_type:'Accessory',size_label:'Universal',brand:'NISU Gear',unit:'set',price:95,compare_price:null,stock_qty:75,featured:false,is_active:true,description:'Balanced jug lifter handle plus 10 hygiene seal caps.',visual_type:'accessory',accent:'#475569'}
+    ],
+    promotions: [
+      {promo_id:1,code:'NISU10',title:'10% Off Student & Campus Orders',subtitle:'Orders ₱200+',discount_type:'percent',discount_value:10,min_order:200,is_active:1},
+      {promo_id:2,code:'HYDRATE25',title:'₱25 Off Dispenser & Bundle Deals',subtitle:'Orders ₱500+',discount_type:'fixed',discount_value:25,min_order:500,is_active:1},
+      {promo_id:3,code:'CAMPUSFREE',title:'Free Express Estancia Delivery',subtitle:'Waives ₱20 fee',discount_type:'delivery',discount_value:20,min_order:100,is_active:1}
+    ],
+    reviews: [
+      {review_id:1,product_id:'purified-5gal',reviewer_name:'Clarisse M. (CFAS)',rating:5,comment:'Super clean taste and punctual campus dorm delivery.',verified_purchase:1,created_at:'Dec 02, 2026'},
+      {review_id:2,product_id:'alkaline-5gal',reviewer_name:'Coach Adrian V.',rating:5,comment:'Great for athletics practice. Sealed caps every time.',verified_purchase:1,created_at:'Dec 04, 2026'},
+      {review_id:3,product_id:'case-500ml',reviewer_name:'CICS Student Org',rating:5,comment:'Ordered 6 cases for our seminar—fast checkout!',verified_purchase:1,created_at:'Dec 05, 2026'}
+    ],
+    bookings: [], orders: [], wishlist: {}, addresses: {}, subscriptions: [], notifications: [], messages: []
+  });
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || seed(); } catch(e){ return seed(); } };
+  const save = db => localStorage.setItem(KEY, JSON.stringify(db));
+  const cfg = () => ({
+    slots: SLOTS.map(s=>({id:s.id,label:s.label})),
+    products: load().products.filter(p=>p.shop_category==='water-refills'||p.shop_category==='bottled-water'||p.id.startsWith('new-5gal')),
+    categories: [
+      {id:'all',label:'All Products',desc:'Complete NISU Water hydration marketplace'},
+      {id:'bottled-water',label:'Bottled Water',desc:'Sealed 350mL, 500mL, 1L cases & packs'},
+      {id:'water-refills',label:'Water Refills',desc:'Purified, Mineral, Alkaline & Distilled 5-gal refills'},
+      {id:'dispensers',label:'Dispensers',desc:'Tabletop, freestanding & USB automatic pumps'},
+      {id:'accessories',label:'Bottles & Accessories',desc:'Reusable jugs, insulated flasks & jug lifters'}
+    ],
+    faq: [
+      {q:'What areas does NISU Water deliver to?',a:'We deliver across NISU Main Campus buildings and dormitories as well as Estancia, Iloilo barangays.'},
+      {q:'How much is the delivery fee?',a:'FREE inside NISU Main Campus and on orders ₱300+ across Estancia. Otherwise ₱20 flat.'},
+      {q:'How is your drinking water purified?',a:'Multi-stage Reverse Osmosis (RO), activated carbon, UV sterilization, and ozone sanitization.'},
+      {q:'What payment methods are accepted?',a:'Cash on Delivery (COD), GCash, Maya, and Approved NISU Campus Department Billing.'}
+    ],
+    articles: [
+      {tag:'Hydration Guide',title:'How Much Water Do NISU Students Need During Exam Week?',summary:'Aim for 2 to 2.5 liters daily—keeping a 1L insulated flask or 5-gallon dorm jug nearby makes hitting your goal easy.',read:'3 min read'},
+      {tag:'Water Safety',title:'How to Keep Your 5-Gallon Jug & Dispenser Clean at Home',summary:'Store jugs away from sunlight and flush dispensers every 60 days to maintain crisp taste.',read:'4 min read'},
+      {tag:'Bulk Orders',title:'Planning Water Supplies for Campus Seminars & Sports Meets',summary:'Estimate 2 bottles per attendee for half-day events, or pair dispensers with 5-gallon refills.',read:'2 min read'}
+    ],
+    today: todayStr(0), tomorrow: todayStr(1), maxDate: todayStr(60),
+    hotline: '+63 917 000 0000', email: 'orders@nisuwater.ph', minLead: 0, cutoffHrs: 2, maxJugs: 50, maxActive: 5, allowReset: true
+  });
+  const pubUser = u => u ? ({id:u.id,username:u.username,email:u.email,first:u.first,middle:u.middle,last:u.last,contact:u.contact,address:u.address,role:u.role,isStaff:['admin','staff','dispatcher','driver'].includes(u.role)}) : null;
+  const slotState = (date, slotId) => {
+    if (date < todayStr(0) || date > todayStr(60)) return date < todayStr(0) ? 'past' : 'closed';
+    const sl = SLOTS.find(s=>s.id===slotId); if (!sl) return 'closed';
+    return new Date(`${date}T${sl.end}`) <= new Date() ? 'past' : 'open';
+  };
+  const enrichCatalog = (db, incAll=false) => db.products.filter(p=>incAll||p.is_active).map(p => {
+    const rvs = db.reviews.filter(r=>r.product_id===p.id);
+    const avg = rvs.length ? Math.round((rvs.reduce((a,b)=>a+b.rating,0)/rvs.length)*10)/10 : 5.0;
+    return {...p, avg_rating: avg, review_count: rvs.length};
+  });
+  const normPhone = raw => { const d=String(raw||'').replace(/\D/g,''); const n=d.startsWith('63')?'0'+d.slice(2):d; return /^09\d{9}$/.test(n)?`+63 ${n.slice(1,4)} ${n.slice(4,7)} ${n.slice(7)}`:null; };
+  const hashPw = async pw => { try { const b=await crypto.subtle.digest('SHA-256', new TextEncoder().encode('nw:'+pw)); return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join(''); } catch(e){ return btoa(pw); } };
+
+  return async function handle(action, payload, queryStr) {
+    const db = load();
+    const q = new URLSearchParams(queryStr || '');
+    const me = db.users.find(u => u.id === db.sessionId) || null;
+    const staff = me && ['admin','staff','dispatcher','driver'].includes(me.role);
+    const notify = (ev, b, msg, aud=null) => db.notifications.unshift({id:Date.now()+Math.random(),user_id:b.userId,audience:aud||(staff?'admin':'customer'),booking_id:b.id,recipient:b.name,channel:'SMS',type:ev,text:msg,time:new Date().toISOString().slice(0,16).replace('T',' ')});
+
+    switch(action) {
+      case 'current_user':
+        save(db);
+        return {success:true,user:pubUser(me),csrf:'static-csrf',config:cfg(),catalog:enrichCatalog(db),promos:db.promotions.filter(p=>p.is_active),wishlist:me?(db.wishlist[me.id]||[]):[]};
+      case 'get_catalog':
+        return {success:true,catalog:enrichCatalog(db, staff && q.get('all')==='1'),promos:db.promotions.filter(p=>(staff&&q.get('all')==='1')||p.is_active)};
+      case 'get_reviews':
+        return {success:true,reviews:db.reviews.filter(r=>r.product_id===q.get('product_id')).reverse()};
+      case 'submit_review': {
+        if(!me) return {success:false,error:'Please sign in.',code:'auth'};
+        db.reviews.push({review_id:Date.now(),product_id:payload.product_id,reviewer_name:`${me.first} ${me.last[0]}.`,rating:payload.rating,comment:payload.comment,verified_purchase:1,created_at:fmtDate(todayStr(0))});
+        save(db); return {success:true,message:'Thank you! Review posted.'};
+      }
+      case 'register': {
+        if(db.users.some(u=>u.username.toLowerCase()===payload.username.toLowerCase())) return {success:false,error:'Username already taken.'};
+        const role = db.users.length === 0 ? 'admin' : 'customer';
+        const id = db.users.length ? Math.max(...db.users.map(u=>u.id))+1 : 1;
+        db.users.push({id,username:payload.username,first:payload.first,middle:payload.middle||'',last:payload.last,email:payload.email,contact:payload.contact,address:payload.address,pwHash:await hashPw(payload.password),role,is_active:1});
+        save(db);
+        return {success:true,message:role==='admin'?'Account created! As first user, you are Admin.':'Account created!'};
+      }
+      case 'login': {
+        const h = await hashPw(payload.password);
+        const u = db.users.find(x=>x.username.toLowerCase()===payload.username.toLowerCase() && x.pwHash===h);
+        if(!u) return {success:false,error:'Invalid username or password.'};
+        db.sessionId = u.id; save(db);
+        return {success:true,user:pubUser(u),csrf:'static-csrf',config:cfg(),wishlist:db.wishlist[u.id]||[]};
+      }
+      case 'logout':
+        db.sessionId = null; save(db); return {success:true};
+      case 'get_slots': {
+        const date = q.get('date') || todayStr(0);
+        const taken = {}; db.bookings.filter(b=>b.date===date&&b.status!=='cancelled').forEach(b=>taken[b.slotId]=b);
+        return {success:true,date,slots:SLOTS.map(s=>{ const t=taken[s.id]; return t?{id:s.id,label:s.label,state:'booked',mine:!!(me&&t.userId===me.id),bookingId:(staff||(me&&t.userId===me.id))?t.id:null}:{id:s.id,label:s.label,state:slotState(date,s.id),mine:false,bookingId:null}; })};
+      }
+      case 'get_bookings': {
+        if(!me) return {success:false,error:'Please log in.',code:'auth'};
+        const list = db.bookings.filter(b=>b.status!=='cancelled'&&(staff||b.userId===me.id)).map(b=>({...b,slotLabel:slotLabel(b.slotId),canEdit:b.status==='scheduled'&&(staff||b.userId===me.id)}));
+        return {success:true,bookings:list};
+      }
+      case 'create_booking': {
+        if(!me) return {success:false,error:'Sign in first.',code:'auth'};
+        const ph = normPhone(payload.phone); if(!ph) return {success:false,error:'Enter a valid 09XXXXXXXXX mobile number.'};
+        if(db.bookings.some(b=>b.date===payload.date&&b.slotId===payload.slotId&&b.status!=='cancelled')) return {success:false,error:'Slot already taken.'};
+        const p = db.products.find(x=>x.id===payload.productId) || db.products[0];
+        const [x,y] = coordsFor(payload.address);
+        const id = 'NW-' + Math.floor(10000+Math.random()*89999);
+        const bk = {id,userId:me.id,name:payload.name,type:payload.type,phone:ph,email:payload.email||'',address:payload.address,date:payload.date,slotId:payload.slotId,productId:p.id,productName:p.name,productUnit:p.unit,unitPrice:p.price,totalAmount:p.price*payload.count,count:payload.count,notes:payload.notes||'',status:'scheduled',x,y};
+        db.bookings.push(bk);
+        notify('BOOKING_CONFIRMED', bk, `NISU WATERS: Confirmed! Slot #${id} (${bk.count}x ${p.name}) on ${fmtDate(bk.date)}, ${slotLabel(bk.slotId)}.`);
+        save(db); return {success:true,booking_id:id,message:`Refill slot locked! Reference: ${id}.`};
+      }
+      case 'reschedule_booking': {
+        if(!me) return {success:false,code:'auth'};
+        const b = db.bookings.find(x=>x.id===payload.id); if(!b) return {success:false,error:'Not found.'};
+        if(db.bookings.some(x=>x.date===payload.date&&x.slotId===payload.slotId&&x.status!=='cancelled'&&x.id!==b.id)) return {success:false,error:'Target slot is already booked.'};
+        b.date=payload.date; b.slotId=payload.slotId;
+        notify('RESCHEDULED', b, `NISU WATERS: Delivery #${b.id} rescheduled to ${fmtDate(b.date)}, ${slotLabel(b.slotId)}.`);
+        save(db); return {success:true,message:`Rescheduled #${b.id} successfully.`};
+      }
+      case 'cancel_booking': {
+        if(!me) return {success:false,code:'auth'};
+        const b = db.bookings.find(x=>x.id===payload.id); if(!b) return {success:false,error:'Not found.'};
+        b.status='cancelled'; notify('BOOKING_CANCELLED', b, `NISU WATERS: Delivery #${b.id} cancelled.`);
+        save(db); return {success:true,message:`Booking #${b.id} cancelled.`};
+      }
+      case 'update_status': {
+        if(!staff) return {success:false,error:'Staff only.'};
+        const b = db.bookings.find(x=>x.id===payload.id); if(!b) return {success:false,error:'Not found.'};
+        b.status = payload.status;
+        if(b.status==='en_route') notify('OUT_FOR_DELIVERY', b, `NISU WATERS: Multicab is on the way with ${b.count}x ${b.productName}.`);
+        if(b.status==='delivered') notify('DELIVERY_COMPLETED', b, `NISU WATERS: Delivery #${b.id} completed!`);
+        save(db); return {success:true,status:b.status};
+      }
+      case 'create_order': {
+        if(!me) return {success:false,code:'auth'};
+        const ph = normPhone(payload.phone); if(!ph) return {success:false,error:'Enter a valid 09XXXXXXXXX mobile number.'};
+        let sub = 0, vItems = [];
+        for(const it of payload.items) {
+          const p = db.products.find(x=>x.id===it.id); if(!p||p.stock_qty<it.qty) return {success:false,error:`Insufficient stock for ${p?p.name:it.id}.`};
+          p.stock_qty -= it.qty; sub += p.price * it.qty;
+          vItems.push({product_id:p.id,product_name:p.name,unit:p.unit,unit_price:p.price,quantity:it.qty,line_total:p.price*it.qty});
+        }
+        let fee = (payload.address.toLowerCase().includes('nisu')||sub>=300)?0:20; if(payload.deliveryMode==='express') fee+=25;
+        let disc = 0;
+        if(payload.promoCode) {
+          const pr = db.promotions.find(x=>x.code.toUpperCase()===payload.promoCode.toUpperCase()&&x.is_active);
+          if(!pr) return {success:false,error:'Invalid promo code.'};
+          if(sub<pr.min_order) return {success:false,error:`Min ₱${pr.min_order} required.`};
+          disc = pr.discount_type==='percent'?Math.round(sub*(pr.discount_value/100)*100)/100:(pr.discount_type==='delivery'?Math.min(fee,pr.discount_value):Math.min(sub,pr.discount_value));
+        }
+        const total = Math.max(0, sub+fee-disc), oid = 'NWO-'+Math.floor(10000+Math.random()*89999);
+        db.orders.unshift({order_id:oid,user_id:me.id,customer_name:payload.name,contact_phone:ph,contact_email:payload.email,delivery_address:payload.address,delivery_mode:payload.deliveryMode,delivery_date:payload.date,slot_id:payload.slotId,slot_label:payload.slotId?slotLabel(payload.slotId):'Standard Next Run',payment_method:payload.paymentMethod,subtotal:sub,delivery_fee:fee,discount_amount:disc,total_amount:total,status:'pending',items:vItems});
+        if(payload.subscribe && vItems[0]) {
+          db.subscriptions.unshift({sub_id:'NWS-'+Math.floor(10000+Math.random()*89999),user_id:me.id,product_id:vItems[0].product_id,product_name:vItems[0].product_name,quantity:vItems[0].quantity,frequency:payload.subFrequency||'weekly',preferred_slot:payload.slotId||'slot-0900',slot_label:slotLabel(payload.slotId||'slot-0900'),delivery_address:payload.address,next_delivery_date:todayStr(7),status:'active'});
+        }
+        notify('ORDER_PLACED', {id:oid,userId:me.id,name:payload.name}, `NISU WATER: Order #${oid} received. Total: ₱${total.toLocaleString()}.`);
+        save(db); return {success:true,order_id:oid,total,message:`Order #${oid} placed successfully!`};
+      }
+      case 'get_orders':
+        return !me ? {success:false,code:'auth'} : {success:true,orders:db.orders.filter(o=>staff||o.user_id===me.id)};
+      case 'track_lookup': {
+        const ref = (q.get('ref')||'').toUpperCase();
+        if(ref.startsWith('NWO-')) { const o=db.orders.find(x=>x.order_id===ref); return o?{success:true,kind:'order',record:{id:o.order_id,name:o.customer_name,address:o.delivery_address,date:o.delivery_date,slotLabel:o.slot_label,total:o.total_amount,status:o.status,items:o.items}}:{success:false,error:'Order not found.'}; }
+        const b = db.bookings.find(x=>x.id===ref); return b?{success:true,kind:'booking',record:{...b,slotLabel:slotLabel(b.slotId)}}:{success:false,error:'Refill booking not found.'};
+      }
+      case 'update_order_status': {
+        if(!staff) return {success:false,error:'Staff only.'};
+        const o = db.orders.find(x=>x.order_id===payload.id); if(!o) return {success:false,error:'Not found.'};
+        o.status = payload.status; notify('ORDER_'+o.status.toUpperCase(), {id:o.order_id,userId:o.user_id,name:o.customer_name}, `NISU WATER: Order #${o.order_id} is now ${o.status.replace(/_/g,' ')}.`);
+        save(db); return {success:true,message:`Order #${o.order_id} updated.`};
+      }
+      case 'toggle_wishlist': {
+        if(!me) return {success:false,code:'auth'};
+        const w = db.wishlist[me.id] || [], idx = w.indexOf(payload.product_id);
+        let saved = false; if(idx>=0) w.splice(idx,1); else { w.push(payload.product_id); saved=true; }
+        db.wishlist[me.id] = w; save(db); return {success:true,saved,wishlist:w};
+      }
+      case 'get_addresses': return me?{success:true,addresses:db.addresses[me.id]||[]}:{success:false,code:'auth'};
+      case 'save_address': {
+        if(!me) return {success:false,code:'auth'};
+        db.addresses[me.id] = db.addresses[me.id]||[];
+        db.addresses[me.id].unshift({address_id:Date.now(),label:payload.label,phone:payload.phone,address:payload.address});
+        save(db); return {success:true,message:'Address saved!'};
+      }
+      case 'delete_address': {
+        if(!me) return {success:false,code:'auth'};
+        db.addresses[me.id] = (db.addresses[me.id]||[]).filter(a=>a.address_id!==payload.address_id);
+        save(db); return {success:true};
+      }
+      case 'update_profile': {
+        if(!me) return {success:false,code:'auth'};
+        me.first=payload.first; me.middle=payload.middle; me.last=payload.last; me.contact=payload.contact; me.address=payload.address;
+        save(db); return {success:true,user:pubUser(me),message:'Profile updated!'};
+      }
+      case 'get_subscriptions': return !me?{success:false,code:'auth'}:{success:true,subscriptions:db.subscriptions.filter(s=>staff||s.user_id===me.id)};
+      case 'create_subscription': {
+        if(!me) return {success:false,code:'auth'};
+        const p = db.products.find(x=>x.id===payload.product_id)||db.products[0], id='NWS-'+Math.floor(10000+Math.random()*89999);
+        db.subscriptions.unshift({sub_id:id,user_id:me.id,product_id:p.id,product_name:p.name,quantity:payload.quantity,frequency:payload.frequency,preferred_slot:payload.preferred_slot,slot_label:slotLabel(payload.preferred_slot),delivery_address:payload.delivery_address,next_delivery_date:payload.next_delivery_date,status:'active'});
+        save(db); return {success:true,message:`Plan #${id} activated!`};
+      }
+      case 'update_subscription': {
+        if(!me) return {success:false,code:'auth'};
+        const s = db.subscriptions.find(x=>x.sub_id===payload.sub_id); if(s) s.status=payload.status;
+        save(db); return {success:true,message:`Subscription updated to ${payload.status}.`};
+      }
+      case 'submit_contact':
+        db.messages.unshift({message_id:Date.now(),name:payload.name,email:payload.email,phone:payload.phone,subject:payload.subject,message:payload.message,status:'new'});
+        save(db); return {success:true,message:'Message sent! Our NISU Water team will reply shortly.'};
+      case 'get_notifications': {
+        if(!me) return {success:false,code:'auth'};
+        const list = staff ? db.notifications.map(n=>({...n,isMine:n.user_id===me.id})) : db.notifications.filter(n=>n.user_id===me.id&&n.audience==='customer');
+        return {success:true,notifications:list.slice(0,100)};
+      }
+      case 'trigger_reminder': {
+        if(!staff) return {success:false,error:'Staff only.'};
+        const tom = todayStr(1), targets = db.bookings.filter(b=>b.date===tom&&b.status==='scheduled');
+        if(!targets.length) return {success:false,error:`No scheduled bookings for tomorrow (${fmtDate(tom)}).`};
+        targets.forEach(b=>notify('REMINDER_24H', b, `NISU WATERS Reminder: Delivery #${b.id} is tomorrow, ${slotLabel(b.slotId)}.`));
+        save(db); return {success:true,message:`${targets.length} reminder(s) queued.`};
+      }
+      case 'admin_get_reports': {
+        if(!staff) return {success:false,error:'Staff only.'};
+        const validO = db.orders.filter(o=>o.status!=='cancelled');
+        const rev = validO.reduce((s,o)=>s+o.total_amount,0), top={};
+        validO.forEach(o=>o.items.forEach(i=>{if(!top[i.product_id])top[i.product_id]={product_id:i.product_id,product_name:i.product_name,units:0,revenue:0};top[i.product_id].units+=i.quantity;top[i.product_id].revenue+=i.line_total;}));
+        return {success:true,stats:{orderRevenue:rev,orderCount:validO.length,pendingOrders:validO.filter(o=>['pending','preparing'].includes(o.status)).length,bookingCount:db.bookings.filter(b=>b.status!=='cancelled').length,activeSubs:db.subscriptions.filter(s=>s.status==='active').length,customerCount:db.users.length},lowStock:db.products.filter(p=>p.is_active&&p.stock_qty<=25),topProducts:Object.values(top).sort((a,b)=>b.units-a.units).slice(0,6)};
+      }
+      case 'admin_save_product': {
+        if(!staff) return {success:false,error:'Staff only.'};
+        let p = db.products.find(x=>x.id===payload.product_id);
+        if(p) Object.assign(p,{name:payload.name,shop_category:payload.shop_category,size_label:payload.size_label,price:payload.price,stock_qty:payload.stock_qty,unit:payload.unit,description:payload.description,featured:payload.featured,is_active:payload.is_active});
+        else { const id='prod-'+Date.now().toString(36); db.products.push({id,product_id:id,name:payload.name,shop_category:payload.shop_category,product_type:'Bottled Case',size_label:payload.size_label,brand:'NISU Pure',unit:payload.unit,price:payload.price,compare_price:null,stock_qty:payload.stock_qty,featured:payload.featured,is_active:payload.is_active,description:payload.description,visual_type:'case-bottle',accent:'#0891b2'}); }
+        save(db); return {success:true,message:`Product '${payload.name}' saved.`};
+      }
+      case 'admin_save_promo': {
+        if(!staff) return {success:false,error:'Staff only.'};
+        const c = payload.code.toUpperCase(); let pr = db.promotions.find(x=>x.code.toUpperCase()===c);
+        if(pr) Object.assign(pr,{title:payload.title,discount_type:payload.discount_type,discount_value:payload.discount_value,min_order:payload.min_order,is_active:payload.is_active?1:0});
+        else db.promotions.push({promo_id:Date.now(),code:c,title:payload.title,subtitle:'',discount_type:payload.discount_type,discount_value:payload.discount_value,min_order:payload.min_order,is_active:payload.is_active?1:0});
+        save(db); return {success:true,message:`Promotion '${c}' saved.`};
+      }
+      case 'admin_get_customers':
+        if(!staff) return {success:false,error:'Staff only.'};
+        return {success:true,customers:db.users.map(u=>({id:u.id,username:u.username,first_name:u.first,last_name:u.last,role:u.role,is_active:u.is_active,order_count:db.orders.filter(o=>o.user_id===u.id).length,booking_count:db.bookings.filter(b=>b.user_id===u.id).length})),messages:db.messages};
+      case 'admin_update_user': {
+        if(!me||me.role!=='admin') return {success:false,error:'Admin only.'};
+        const u = db.users.find(x=>x.id===payload.user_id); if(u) u.role=payload.role;
+        save(db); return {success:true,message:'User updated.'};
+      }
+      case 'admin_resolve_message': {
+        const m = db.messages.find(x=>x.message_id===payload.message_id); if(m) m.status='resolved';
+        save(db); return {success:true};
+      }
+      case 'reset_demo': {
+        if(!me||me.role!=='admin') return {success:false,error:'Admin only.'};
+        db.bookings = [
+          {id:'NW-10101',userId:me.id,name:'Prof. Maria Elena Del Rosario',type:'business',phone:'+63 917 234 8901',address:'NISU Main Campus, Fisheries Wing, Estancia, Iloilo',date:todayStr(0),slotId:'slot-0900',productId:'purified-5gal',productName:'Purified Water (5-Gallon Refill)',productUnit:'jug',count:6,totalAmount:150,status:'delivered',x:26,y:32},
+          {id:'NW-10102',userId:me.id,name:'Estancia Municipal Hall',type:'business',phone:'+63 918 555 0142',address:'Rizal Street, Poblacion, Estancia, Iloilo',date:todayStr(0),slotId:'slot-1000',productId:'alkaline-5gal',productName:'Alkaline Water (5-Gallon Refill)',productUnit:'jug',count:10,totalAmount:350,status:'en_route',x:30,y:64},
+          {id:'NW-10103',userId:me.id,name:'Juan Dela Cruz',type:'residential',phone:'+63 927 310 7765',address:'Barangay Pa-on, Estancia, Iloilo',date:todayStr(0),slotId:'slot-1700',productId:'mineral-5gal',productName:'Mineral Water (5-Gallon Refill)',productUnit:'jug',count:3,totalAmount:90,status:'scheduled',x:78,y:28},
+          {id:'NW-10104',userId:me.id,name:'NISU CICS Office',type:'business',phone:'+63 939 888 4120',address:'NISU Main Campus, CICS Building, Estancia, Iloilo',date:todayStr(1),slotId:'slot-0900',productId:'case-500ml',productName:'Bottled Purified Water (500 mL × 24 Case)',productUnit:'case',count:4,totalAmount:720,status:'scheduled',x:38,y:58}
+        ];
+        save(db); return {success:true,message:'4 sample slot bookings created.'};
+      }
+      default: return {success:false,error:'Unknown action'};
+    }
+  };
+})();
+
+/* =====================================================================
+   FRONTEND APPLICATION CONTROLLER
+   ===================================================================== */
+let CONFIG={slots:[],products:[],categories:[],faq:[],articles:[],today:'',tomorrow:'',maxDate:'',hotline:'+63 917 000 0000',email:'orders@nisuwater.ph',minLead:0,cutoffHrs:2,maxJugs:50,maxActive:5,allowReset:true};
+let CSRF='',currentUser=null,catalog=[],promotions=[],wishlist=[],cart=[];
+try{cart=JSON.parse(localStorage.getItem('nisu_cart')||'[]');}catch(e){cart=[];}
+let cachedBookings=[],cachedOrders=[],cachedSubscriptions=[],cachedAddresses=[],cachedNotifications=[],adminCustomers=[],adminMessages=[];
+let slotState=[],dispatchSlotState=[],selectedSlot=null,outboxFilter='all',outboxCount=0,activeTab='home',shopCategory='all',shopQuery='',currentProductId=null,currentAccountTab='orders',currentAdminTab='reports',pendingAuthAction=null,simInterval=null,simIndex=0,toastTimer=null,pollTimer=null,heroTimer=null,heroIndex=0,dragging=false;
+
+const isStaff=()=>!!(currentUser&&currentUser.isStaff),isAdmin=()=>!!(currentUser&&currentUser.role==='admin'),$=id=>document.getElementById(id);
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function slotLabel(id){const s=(CONFIG.slots||[]).find(x=>x.id===id);return s?s.label:id;}
+function getProduct(id){return catalog.find(p=>p.id===id)||(CONFIG.products||[]).find(p=>p.id===id)||catalog[0]||{id:'purified-5gal',name:'Purified Water (5-Gallon Refill)',unit:'jug',price:25,stock_qty:50};}
+function fmtDate(iso){if(!iso)return'';const[y,m,d]=iso.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('en-PH',{month:'short',day:'numeric',year:'numeric'});}
+function fmtPhone(raw){const d=String(raw||'').replace(/\D/g,''),n=d.startsWith('63')?d.slice(2):d.startsWith('0')?d.slice(1):d;return n.length===10?`+63 ${n.slice(0,3)} ${n.slice(3,6)} ${n.slice(6)}`:String(raw||'');}
+function phoneKey(raw){let d=String(raw||'').replace(/\D/g,'');if(d.startsWith('63'))d=d.slice(2);else if(d.startsWith('0'))d=d.slice(1);return d;}
+function telHref(raw){return'tel:+'+String(raw||'').replace(/\D/g,'');}
+function showToast(text,isError=false){const t=$('toast');$('toast-text').textContent=text;$('toast-icon').textContent=isError?'⚠':'✓';t.classList.remove('translate-y-24','opacity-0');t.classList.add('translate-y-0','opacity-100');clearTimeout(toastTimer);toastTimer=setTimeout(()=>{t.classList.remove('translate-y-0','opacity-100');t.classList.add('translate-y-24','opacity-0');},isError?5000:3500);}
+
+async function apiCall(action,payload=null,query=''){
+  if(!REMOTE_API_URL){
+    const res=await nwEngine(action,payload,query);
+    if(res.config){CONFIG=res.config;applyConfigText();}
+    return res;
+  }
+  const opts={headers:{'Content-Type':'application/json','X-CSRF-Token':CSRF},credentials:'include'};
+  if(payload!==null){opts.method='POST';opts.body=JSON.stringify(payload);}
+  try{
+    const r=await fetch(`${REMOTE_API_URL}?action=${action}${query}`,opts),res=await r.json();
+    if(res.csrf)CSRF=res.csrf;if(res.config){CONFIG=res.config;applyConfigText();}
+    return res;
+  }catch(e){return{success:false,error:'Cannot reach backend API.'};}
+}
+function applyConfigText(){document.querySelectorAll('[data-cfg]').forEach(el=>{const m={hotline:CONFIG.hotline};if(m[el.dataset.cfg])el.textContent=m[el.dataset.cfg];});}
+function updateSeoMeta(page,sub=''){
+  const map={home:['NISU Water — Bottled Water, Water Refill Delivery & Dispensers in Estancia, Iloilo',false],shop:['Shop Bottled Water, Refills, Dispensers & Accessories | NISU Water',!!(shopQuery||$('shop-sort')?.value!=='featured')],product:[`${getProduct(sub)?.name||'Product Details'} | NISU Water`,false],booking:['Book Exclusive Water Refill Delivery Slot | NISU Water',false],track:['Track Order & Refill Delivery | NISU Water',false],about:['About NISU Water | Estancia, Iloilo',false],contact:['Contact NISU Water',false],faq:['FAQ | NISU Water',false],privacy:['Privacy Policy | NISU Water',false],terms:['Terms & Conditions | NISU Water',false],account:['My Account | NISU Water',true],checkout:['Checkout | NISU Water',true],admin:['Admin Dashboard | NISU Water',true],dispatch:['Live Dispatch Board | NISU Water',true],map:['Fleet Map | NISU Water',true],outbox:['SMS Outbox | NISU Water',true]};
+  const[title,noIndex]=map[page]||map.home;document.title=title;
+  const rMeta=$('meta-robots');if(rMeta)rMeta.setAttribute('content',noIndex?'noindex, nofollow':'index, follow');
+  try{
+    let path='/';
+    if(page==='shop') path=shopCategory!=='all'?`/shop/${shopCategory}`:'/shop';
+    else if(page==='product'&&currentProductId) path=`/product/${currentProductId}`;
+    else if(page==='privacy') path='/privacy-policy';
+    else if(page!=='home') path=`/${page}`;
+    history.replaceState(null,'',path);
+  }catch(e){}
+}
+
+function productArtSvg(p){
+  const c=p.accent||'#0891b2',vt=p.visual_type||'jug-round';let s='';
+  if(vt==='jug-round'||vt==='jug-slim'){const w=vt==='jug-slim'?'34':'44',x=vt==='jug-slim'?'33':'28';s=`<rect x="43" y="12" width="14" height="8" rx="2" fill="#0f172a"/><rect x="${x}" y="22" width="${w}" height="64" rx="10" fill="${c}" opacity="0.22" stroke="${c}" stroke-width="3"/><path d="M${x},55 Q50,48 ${Number(x)+Number(w)},55 L${Number(x)+Number(w)},80 Q50,86 ${x},80 Z" fill="${c}" opacity="0.55"/><circle cx="50" cy="46" r="9" fill="#ffffff" opacity="0.85"/>`;}
+  else if(vt==='dispenser'){s=`<rect x="38" y="10" width="24" height="22" rx="6" fill="${c}" opacity="0.35" stroke="${c}" stroke-width="2.5"/><rect x="28" y="32" width="44" height="56" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="2.5"/><rect x="35" y="42" width="30" height="16" rx="3" fill="#0f172a"/><circle cx="43" cy="50" r="3" fill="#ef4444"/><circle cx="57" cy="50" r="3" fill="#06b6d4"/>`;}
+  else if(vt==='pump'){s=`<rect x="38" y="38" width="24" height="46" rx="6" fill="${c}" opacity="0.85"/><path d="M50,38 L50,24 Q50,18 62,18 L72,18" fill="none" stroke="${c}" stroke-width="4" stroke-linecap="round"/><circle cx="50" cy="54" r="5" fill="#06b6d4"/>`;}
+  else if(vt==='tumbler'){s=`<rect x="42" y="14" width="16" height="8" rx="3" fill="#0f172a"/><rect x="36" y="22" width="28" height="64" rx="8" fill="${c}"/><rect x="36" y="36" width="28" height="12" fill="#ffffff" opacity="0.25"/>`;}
+  else if(vt==='accessory'){s=`<circle cx="50" cy="50" r="24" fill="none" stroke="${c}" stroke-width="5"/><rect x="38" y="44" width="24" height="12" rx="4" fill="${c}"/>`;}
+  else{s=`<rect x="24" y="26" width="16" height="58" rx="4" fill="${c}" opacity="0.8"/><rect x="42" y="20" width="16" height="64" rx="4" fill="${c}"/><rect x="60" y="26" width="16" height="58" rx="4" fill="${c}" opacity="0.7"/><rect x="28" y="20" width="8" height="6" rx="1" fill="#0f172a"/><rect x="46" y="14" width="8" height="6" rx="1" fill="#0f172a"/><rect x="64" y="20" width="8" height="6" rx="1" fill="#0f172a"/>`;}
+  return`<svg viewBox="0 0 100 100" class="w-24 h-24 mx-auto" role="img" aria-label="${esc(p.name)}">${s}</svg>`;
+}
+function productCardHtml(p){
+  const saved=wishlist.includes(p.id),disc=p.compare_price&&p.compare_price>p.price?Math.round((1-p.price/p.compare_price)*100):0,out=p.stock_qty<=0;
+  return`<div class="group rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 overflow-hidden hover:border-cyan-500 hover:shadow-lg transition-all flex flex-col">
+    <div onclick="openProduct('${esc(p.id)}')" class="cursor-pointer relative bg-gradient-to-br from-slate-50 to-cyan-50/40 dark:from-slate-800/60 dark:to-slate-900 p-6 flex items-center justify-center">
+      ${disc>0?`<span class="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-full bg-rose-500 text-white text-[10px] font-extrabold">-${disc}%</span>`:''}
+      ${out?`<span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-slate-800 text-white text-[10px] font-bold">Out of Stock</span>`:''}
+      <button type="button" onclick="event.stopPropagation();toggleWishlist('${esc(p.id)}')" class="absolute bottom-2.5 right-2.5 w-8 h-8 rounded-full bg-white/90 dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700 flex items-center justify-center text-xs ${saved?'text-rose-500':'text-slate-400 hover:text-rose-500'}">${saved?'♥':'♡'}</button>
+      <div class="group-hover:scale-105 transition-transform">${productArtSvg(p)}</div>
+    </div>
+    <div class="p-4 flex-1 flex flex-col justify-between space-y-3">
+      <div onclick="openProduct('${esc(p.id)}')" class="cursor-pointer space-y-1"><div class="flex justify-between text-[10px] uppercase text-slate-400 font-semibold"><span>${esc(p.brand)} · ${esc(p.size_label)}</span><span class="text-amber-500 font-mono">★ ${p.avg_rating>0?p.avg_rating.toFixed(1):'5.0'} (${p.review_count})</span></div><h3 class="text-sm font-bold leading-snug line-clamp-2">${esc(p.name)}</h3></div>
+      <div class="space-y-2.5"><div class="flex items-baseline gap-2"><span class="text-base font-extrabold font-mono text-cyan-700 dark:text-cyan-400">₱${Number(p.price).toLocaleString()}</span>${p.compare_price?`<span class="text-xs font-mono text-slate-400 line-through">₱${Number(p.compare_price).toLocaleString()}</span>`:''}<span class="text-[10px] text-slate-400">/ ${esc(p.unit)}</span></div><div class="flex gap-2"><button type="button" ${out?'disabled':''} onclick="addToCart('${esc(p.id)}',1)" class="flex-1 py-2 rounded-xl bg-slate-900 dark:bg-cyan-600 text-white text-xs font-bold disabled:opacity-40">${out?'Unavailable':'Add to Cart'}</button><button type="button" onclick="openProduct('${esc(p.id)}')" class="px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold">Details</button></div></div>
+    </div></div>`;
+}
+
+const HERO_SLIDES=[
+  {badge:'NISU Water Official Marketplace',title:'Safe, Affordable Drinking Water Delivered Across NISU & Estancia',desc:'Shop bottled water cases, 5-gallon purified/alkaline/mineral refills, hot & cold dispensers, and insulated flasks—or lock an exclusive 1-hour refill slot.'},
+  {badge:'Student & Dorm Saver Promo',title:'Use Code NISU10 for 10% Off Orders ₱200+ & Free Campus Delivery',desc:'Zero delivery fee inside NISU Main Campus colleges and dormitories. Same-day delivery windows 9:00 AM to 6:00 PM.'},
+  {badge:'Subscriptions & Bulk Event Orders',title:'Set Recurring Weekly Refills or Order Bulk Cases for Campus Events',desc:'Schedule automatic weekly, bi-weekly, or monthly deliveries and manage them anytime from your account.'}
+];
+function setHeroSlide(i){heroIndex=i%HERO_SLIDES.length;const s=HERO_SLIDES[heroIndex];if($('hero-badge'))$('hero-badge').textContent=s.badge;if($('hero-title'))$('hero-title').textContent=s.title;if($('hero-desc'))$('hero-desc').textContent=s.desc;document.querySelectorAll('.hero-dot').forEach((d,idx)=>{d.classList.toggle('w-6',idx===heroIndex);d.classList.toggle('bg-cyan-400',idx===heroIndex);d.classList.toggle('w-3',idx!==heroIndex);d.classList.toggle('bg-white/30',idx!==heroIndex);});}
+function renderHome(){
+  if($('home-promos-strip'))$('home-promos-strip').innerHTML=promotions.slice(0,3).map(pr=>`<div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-between gap-3"><div><div class="text-xs font-extrabold">${esc(pr.title)}</div><div class="text-[11px] text-slate-500">${esc(pr.subtitle||'')}</div></div><button onclick="copyPromo('${esc(pr.code)}')" class="px-2.5 py-1.5 rounded-lg bg-cyan-50 dark:bg-cyan-950/60 border border-cyan-200 dark:border-cyan-800 font-mono text-[11px] font-extrabold text-cyan-700 dark:text-cyan-300 shrink-0">${esc(pr.code)}</button></div>`).join('');
+  const cats=(CONFIG.categories||[]).filter(c=>c.id!=='all'),icons={'bottled-water':'🥤','water-refills':'💧','dispensers':'🚰','accessories':'🧴'};
+  if($('home-categories-grid'))$('home-categories-grid').innerHTML=cats.map(c=>`<div onclick="openShop('${esc(c.id)}')" class="cursor-pointer p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-cyan-500 hover:shadow-md transition-all space-y-2"><div class="text-2xl">${icons[c.id]||'💧'}</div><h3 class="text-sm font-extrabold">${esc(c.label)}</h3><p class="text-[11px] text-slate-500">${esc(c.desc)}</p><div class="text-[11px] font-mono text-cyan-600 font-bold pt-1">${catalog.filter(p=>p.shop_category===c.id).length} item(s) →</div></div>`).join('');
+  const feat=catalog.filter(p=>p.featured).slice(0,8);
+  if($('home-featured-grid'))$('home-featured-grid').innerHTML=(feat.length?feat:catalog.slice(0,8)).map(productCardHtml).join('');
+  const artHtml=(CONFIG.articles||[]).map(a=>`<article class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-2"><div class="flex justify-between text-[10px] font-mono uppercase text-cyan-600 font-bold"><span>${esc(a.tag)}</span><span>${esc(a.read)}</span></div><h3 class="text-sm font-extrabold">${esc(a.title)}</h3><p class="text-xs text-slate-500 leading-relaxed">${esc(a.summary)}</p></article>`).join('');
+  if($('home-articles-grid'))$('home-articles-grid').innerHTML=artHtml;if($('about-articles-grid'))$('about-articles-grid').innerHTML=artHtml;
+}
+function copyPromo(c){try{navigator.clipboard.writeText(c);}catch(e){}showToast(`Promo code ${c} copied! Apply it at checkout.`);}
+function highlightNav(){document.querySelectorAll('.nav-pill').forEach(b=>{const k=b.dataset.nav,on=(k===activeTab&&activeTab!=='shop')||(activeTab==='shop'&&k==='shop-'+shopCategory);['bg-slate-900','text-white','dark:bg-cyan-600'].forEach(c=>b.classList.toggle(c,on));['text-slate-600','dark:text-slate-300','hover:bg-slate-100','dark:hover:bg-slate-800'].forEach(c=>b.classList.toggle(c,!on));});}
+function switchTab(tab){
+  if(['admin','dispatch','map','outbox'].includes(tab)&&!isStaff()){if(!currentUser){pendingAuthAction=()=>switchTab(tab);openAuthModal('login');return;}tab='home';}
+  if((tab==='account'||tab==='checkout')&&!currentUser){pendingAuthAction=()=>switchTab(tab);openAuthModal('login');showToast('Please sign in to continue.');return;}
+  activeTab=tab;
+  ['home','shop','product','checkout','account','booking','track','about','contact','faq','privacy','terms','admin','dispatch','map','outbox'].forEach(v=>{const el=$(`tab-${v}`);if(el)el.classList.toggle('hidden',v!==tab);});
+  if(tab!=='map')stopSim();highlightNav();updateSeoMeta(tab,currentProductId||shopCategory);window.scrollTo({top:0,behavior:'smooth'});
+  if(tab==='home')renderHome();if(tab==='shop')renderShopView();if(tab==='booking'){$('booking-auth-hint').textContent=currentUser?`Signed in as @${currentUser.username}`:'Guest mode: sign in on submit to lock slot.';loadSlots();}
+  if(tab==='track')renderTrackView();if(tab==='checkout')renderCheckout();if(tab==='account')renderAccountTab();if(tab==='admin')renderAdminTab();if(tab==='dispatch')loadDispatchBoard();if(tab==='map')renderFleetMap();if(tab==='outbox')updateOutboxUI();
+}
+
+function openShop(cat='all'){shopCategory=cat||'all';switchTab('shop');}
+function handleHeaderSearch(e){e.preventDefault();shopQuery=($('header-search-input')?.value||$('mobile-search-input')?.value||'').trim();if($('search-suggestions'))$('search-suggestions').classList.add('hidden');switchTab('shop');}
+function onHeaderSearchInput(val){
+  const box=$('search-suggestions');if(!box)return;const q=val.trim().toLowerCase();if(q.length<2){box.classList.add('hidden');return;}
+  const m=catalog.filter(p=>p.name.toLowerCase().includes(q)||p.shop_category.toLowerCase().includes(q)||p.size_label.toLowerCase().includes(q)||p.brand.toLowerCase().includes(q)).slice(0,6);
+  box.innerHTML=m.length?m.map(p=>`<button type="button" onclick="$('search-suggestions').classList.add('hidden');openProduct('${esc(p.id)}')" class="w-full px-4 py-2.5 text-left hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between gap-3 border-b border-slate-100 dark:border-slate-800 last:border-0"><div><div class="text-xs font-bold">${esc(p.name)}</div><div class="text-[10px] text-slate-400">${esc(p.brand)} · ${esc(p.size_label)}</div></div><span class="text-xs font-mono font-bold text-cyan-600">₱${p.price}</span></button>`).join(''):`<div class="p-3 text-xs text-slate-400">No products matching "${esc(val)}".</div>`;
+  box.classList.remove('hidden');
+}
+function renderShopView(){
+  const m=(CONFIG.categories||[]).find(c=>c.id===shopCategory)||{label:'All Hydration Products',desc:'Browse bottled water, refills, dispensers & accessories.'};
+  $('shop-breadcrumb').textContent=m.label;$('shop-heading').textContent=shopQuery?`Search results for "${shopQuery}"`:m.label;$('shop-sub').textContent=m.desc;
+  $('filter-categories').innerHTML=(CONFIG.categories||[]).map(c=>`<button type="button" onclick="shopCategory='${esc(c.id)}';renderShopView()" class="w-full text-left px-2.5 py-1.5 rounded-lg ${shopCategory===c.id?'bg-cyan-50 dark:bg-cyan-950/50 text-cyan-700 font-bold':'text-slate-600 dark:text-slate-400'}">${esc(c.label)}</button>`).join('');
+  const sz=[...new Set(catalog.map(p=>p.size_label))],cs=$('filter-size').value;$('filter-size').innerHTML=`<option value="">All Sizes</option>`+sz.map(s=>`<option value="${esc(s)}" ${s===cs?'selected':''}>${esc(s)}</option>`).join('');
+  const tp=[...new Set(catalog.map(p=>p.product_type))],ct=$('filter-type').value;$('filter-type').innerHTML=`<option value="">All Types</option>`+tp.map(t=>`<option value="${esc(t)}" ${t===ct?'selected':''}>${esc(t)}</option>`).join('');
+  renderShopGrid();
+}
+function resetShopFilters(){shopCategory='all';shopQuery='';if($('header-search-input'))$('header-search-input').value='';if($('mobile-search-input'))$('mobile-search-input').value='';$('filter-min-price').value='';$('filter-max-price').value='';$('filter-size').value='';$('filter-type').value='';$('filter-rating').value='0';$('filter-instock').checked=false;$('shop-sort').value='featured';renderShopView();}
+function renderShopGrid(){
+  const minP=parseFloat($('filter-min-price').value)||0,maxP=parseFloat($('filter-max-price').value)||Infinity,size=$('filter-size').value,type=$('filter-type').value,minR=parseFloat($('filter-rating').value)||0,inS=$('filter-instock').checked,sort=$('shop-sort').value,q=shopQuery.toLowerCase();
+  let list=catalog.filter(p=>(shopCategory==='all'||p.shop_category===shopCategory)&&(!q||p.name.toLowerCase().includes(q)||p.shop_category.toLowerCase().includes(q)||p.size_label.toLowerCase().includes(q)||p.brand.toLowerCase().includes(q)||(p.description||'').toLowerCase().includes(q))&&p.price>=minP&&p.price<=maxP&&(!size||p.size_label===size)&&(!type||p.product_type===type)&&(minR<=0||(p.avg_rating||5)>=minR)&&(!inS||p.stock_qty>0));
+  if(sort==='price-asc')list.sort((a,b)=>a.price-b.price);else if(sort==='price-desc')list.sort((a,b)=>b.price-a.price);else if(sort==='rating')list.sort((a,b)=>b.avg_rating-a.avg_rating);else list.sort((a,b)=>(b.featured?1:0)-(a.featured?1:0));
+  $('shop-result-count').textContent=`${list.length} product(s)`;
+  $('shop-active-filters').innerHTML=(shopCategory!=='all'?`<span class="px-2.5 py-1 rounded-full bg-cyan-50 dark:bg-cyan-950 text-cyan-700 text-[11px] font-semibold">Category: ${esc(shopCategory)}</span>`:'')+(shopQuery?`<span class="px-2.5 py-1 rounded-full bg-slate-200 dark:bg-slate-800 text-xs">Search: "${esc(shopQuery)}" <button onclick="shopQuery='';$('header-search-input').value='';renderShopView()" class="ml-1 font-bold">×</button></span>`:'');
+  $('shop-products-grid').innerHTML=list.length?list.map(productCardHtml).join(''):`<div class="col-span-full p-10 text-center rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs text-slate-500">No products match your filters. <button onclick="resetShopFilters()" class="text-cyan-600 font-bold underline">Reset</button></div>`;
+  updateSeoMeta('shop');
+}
+
+async function openProduct(id){
+  currentProductId=id;const p=getProduct(id);if(!p)return;switchTab('product');$('pd-breadcrumb').textContent=p.name;
+  const saved=wishlist.includes(p.id),disc=p.compare_price&&p.compare_price>p.price?Math.round((1-p.price/p.compare_price)*100):0;
+  $('product-detail-container').innerHTML=`<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+    <div class="md:col-span-5 rounded-3xl bg-gradient-to-br from-slate-50 to-cyan-50 dark:from-slate-800 dark:to-slate-900 border border-slate-200 dark:border-slate-700 p-10 flex flex-col items-center relative">${disc>0?`<span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-rose-500 text-white text-xs font-extrabold">Save ${disc}%</span>`:''}<div class="scale-150 my-8">${productArtSvg(p)}</div><span class="text-[11px] font-mono text-slate-400 mt-4">SKU: ${esc(p.id)} · ${esc(p.brand)}</span></div>
+    <div class="md:col-span-7 space-y-5">
+      <div><span class="px-2.5 py-1 rounded-full bg-cyan-50 dark:bg-cyan-950 text-cyan-700 text-[11px] font-bold uppercase">${esc(p.product_type)} · ${esc(p.size_label)}</span><h1 class="text-2xl sm:text-3xl font-extrabold mt-2">${esc(p.name)}</h1>
+      <div class="flex items-center gap-3 mt-2 text-xs"><span class="text-amber-500 font-bold font-mono">★ ${p.avg_rating>0?p.avg_rating.toFixed(1):'5.0'}</span><span class="text-slate-400">(${p.review_count} review(s))</span><span>·</span><span class="${p.stock_qty>0?'text-emerald-600':'text-rose-500'} font-bold">${p.stock_qty>0?`In Stock (${p.stock_qty} available)`:'Out of Stock'}</span></div></div>
+      <div class="flex items-baseline gap-3"><span class="text-3xl font-extrabold font-mono text-cyan-700 dark:text-cyan-400">₱${Number(p.price).toLocaleString()}</span>${p.compare_price?`<span class="text-base font-mono text-slate-400 line-through">₱${Number(p.compare_price).toLocaleString()}</span>`:''}<span class="text-xs text-slate-500">per ${esc(p.unit)}</span></div>
+      <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${esc(p.description||'')}</p>
+      <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 text-xs space-y-1"><div><strong>Delivery:</strong> Free inside NISU Main Campus &amp; Estancia orders ₱300+ (otherwise ₱20).</div><div><strong>Slot Option:</strong> Need a guaranteed 1-hour multicab window? Book directly via our slot scheduler.</div></div>
+      <div class="flex flex-wrap items-center gap-3 pt-2">
+        <div class="flex items-center border border-slate-300 dark:border-slate-700 rounded-xl overflow-hidden"><button type="button" onclick="const q=$('pd-qty');q.value=Math.max(1,(parseInt(q.value)||1)-1)" class="px-3.5 py-2.5 bg-slate-50 dark:bg-slate-800 font-bold">-</button><input type="number" id="pd-qty" value="1" min="1" max="${Math.max(1,p.stock_qty)}" class="w-14 text-center py-2.5 text-sm font-mono font-bold bg-white dark:bg-slate-900"><button type="button" onclick="const q=$('pd-qty');q.value=Math.min(${Math.max(1,p.stock_qty)},(parseInt(q.value)||1)+1)" class="px-3.5 py-2.5 bg-slate-50 dark:bg-slate-800 font-bold">+</button></div>
+        <button type="button" ${p.stock_qty<=0?'disabled':''} onclick="addToCart('${esc(p.id)}',parseInt($('pd-qty').value)||1);openCartDrawer()" class="flex-1 min-w-[160px] py-3 px-5 rounded-xl bg-cyan-600 hover:bg-cyan-700 disabled:opacity-40 text-white font-bold text-xs shadow-md">Add to Cart &amp; Checkout</button>
+        <button type="button" onclick="toggleWishlist('${esc(p.id)}',true)" class="px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-bold">${saved?'♥ Saved':'♡ Save'}</button>
+        ${(p.shop_category==='water-refills'||p.shop_category==='bottled-water')?`<button type="button" onclick="bookProductSlot('${esc(p.id)}')" class="px-4 py-3 rounded-xl bg-slate-900 dark:bg-slate-800 text-white text-xs font-bold">Book 1-Hr Slot</button>`:''}
+      </div>
+    </div></div>`;
+  await loadProductReviews(id);
+}
+function bookProductSlot(pid){switchTab('booking');if($('cust-product')){const opt=[...$('cust-product').options].find(o=>o.value===pid);if(opt){$('cust-product').value=pid;updateProductSummary();}}}
+async function loadProductReviews(pid){
+  const res=await apiCall('get_reviews',null,'&product_id='+encodeURIComponent(pid)),reviews=res.success?res.reviews:[];
+  $('product-reviews-container').innerHTML=`<div class="border-b border-slate-200 dark:border-slate-800 pb-4"><h2 class="text-lg font-extrabold">Customer Reviews &amp; Ratings</h2><p class="text-xs text-slate-500">Feedback from NISU Water buyers and verified refill customers.</p></div>
+    <form onsubmit="handleReviewSubmit(event,'${esc(pid)}')" class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 space-y-3"><div class="flex items-center gap-3"><label class="text-xs font-bold">Your Rating:</label><select id="rev-rating" class="px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-bold"><option value="5">★★★★★ (5/5)</option><option value="4">★★★★☆ (4/5)</option><option value="3">★★★☆☆ (3/5)</option><option value="2">★★☆☆☆ (2/5)</option><option value="1">★☆☆☆☆ (1/5)</option></select></div><div class="flex flex-col sm:flex-row gap-2"><input type="text" id="rev-comment" required maxlength="600" placeholder="Share your experience..." class="flex-1 px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs"><button type="submit" class="px-5 py-2.5 rounded-xl bg-cyan-600 text-white text-xs font-bold">Post Review</button></div></form>
+    <div class="divide-y divide-slate-100 dark:divide-slate-800">${reviews.length?reviews.map(r=>`<div class="py-3 space-y-1"><div class="flex justify-between text-xs"><div class="flex items-center gap-2"><span class="font-bold">${esc(r.reviewer_name)}</span>${r.verified_purchase?'<span class="px-1.5 py-0.5 rounded bg-emerald-100 dark:bg-emerald-950 text-emerald-700 text-[10px] font-bold">Verified Buyer</span>':''}</div><span class="text-[11px] text-slate-400 font-mono">${esc(r.created_at)}</span></div><div class="text-amber-500 text-xs">${'★'.repeat(r.rating)}${'☆'.repeat(5-r.rating)}</div><p class="text-xs text-slate-600 dark:text-slate-300">${esc(r.comment)}</p></div>`).join(''):'<p class="text-xs text-slate-400 py-4">No reviews yet. Be the first!</p>'}</div>`;
+}
+async function handleReviewSubmit(e,pid){e.preventDefault();if(!currentUser){pendingAuthAction=()=>handleReviewSubmit(e,pid);openAuthModal('login');showToast('Sign in to post a review.');return;}const res=await apiCall('submit_review',{product_id:pid,rating:parseInt($('rev-rating').value)||5,comment:$('rev-comment').value.trim()});showToast(res.success?res.message:(res.error||'Failed.'),!res.success);if(res.success){await reloadCatalog();openProduct(pid);}}
+
+function saveCart(){try{localStorage.setItem('nisu_cart',JSON.stringify(cart));}catch(e){}updateCartBadge();}
+function updateCartBadge(){if($('cart-badge'))$('cart-badge').textContent=cart.reduce((s,x)=>s+x.qty,0);}
+function addToCart(pid,qty=1){const p=getProduct(pid);if(!p||p.stock_qty<=0){showToast('Item out of stock.',true);return;}const ex=cart.find(x=>x.id===pid);if(ex)ex.qty=Math.min(p.stock_qty,ex.qty+qty);else cart.push({id:pid,qty:Math.min(p.stock_qty,qty)});saveCart();renderCartDrawer();showToast(`Added ${qty}× ${p.name} to cart.`);}
+function updateCartQty(pid,d){const i=cart.findIndex(x=>x.id===pid);if(i===-1)return;const p=getProduct(pid),n=cart[i].qty+d;if(n<=0)cart.splice(i,1);else cart[i].qty=Math.min(p.stock_qty||99,n);saveCart();renderCartDrawer();if(activeTab==='checkout')renderCheckout();}
+function clearCart(){cart=[];saveCart();renderCartDrawer();}
+function openCartDrawer(){renderCartDrawer();const d=$('cart-drawer');d.classList.remove('hidden');d.classList.add('flex');}
+function closeCartDrawer(){const d=$('cart-drawer');d.classList.add('hidden');d.classList.remove('flex');}
+function renderCartDrawer(){
+  const box=$('cart-drawer-items'),sum=$('cart-drawer-summary');
+  if(!cart.length){box.innerHTML=`<div class="h-full flex flex-col items-center justify-center text-center space-y-3 text-slate-400"><div class="text-4xl">🛒</div><p class="text-xs">Your cart is empty.</p><button onclick="closeCartDrawer();openShop('all')" class="px-4 py-2 rounded-xl bg-cyan-600 text-white text-xs font-bold">Browse Products</button></div>`;sum.innerHTML='';return;}
+  let sub=0;box.innerHTML=cart.map(it=>{const p=getProduct(it.id),line=p.price*it.qty;sub+=line;return`<div class="p-3 rounded-2xl border border-slate-200 dark:border-slate-800 flex items-center gap-3"><div class="w-14 h-14 rounded-xl bg-slate-50 dark:bg-slate-800 flex items-center justify-center shrink-0 scale-75">${productArtSvg(p)}</div><div class="flex-1 min-w-0"><div class="text-xs font-bold truncate">${esc(p.name)}</div><div class="text-[11px] font-mono text-cyan-600">₱${p.price} / ${esc(p.unit)}</div><div class="flex items-center gap-2 mt-1.5"><button onclick="updateCartQty('${esc(p.id)}',-1)" class="w-6 h-6 rounded bg-slate-100 dark:bg-slate-800 text-xs font-bold">-</button><span class="text-xs font-mono font-bold">${it.qty}</span><button onclick="updateCartQty('${esc(p.id)}',1)" class="w-6 h-6 rounded bg-slate-100 dark:bg-slate-800 text-xs font-bold">+</button><button onclick="updateCartQty('${esc(p.id)}',-999)" class="ml-auto text-[11px] text-rose-500">Remove</button></div></div><div class="text-xs font-mono font-extrabold">₱${line.toLocaleString()}</div></div>`;}).join('');
+  const fee=sub>=300?0:20;
+  sum.innerHTML=`<div class="space-y-1 text-xs"><div class="flex justify-between"><span class="text-slate-500">Subtotal</span><span class="font-mono font-bold">₱${sub.toLocaleString()}</span></div><div class="flex justify-between"><span class="text-slate-500">Est. Delivery Fee</span><span class="font-mono font-bold">₱${fee}</span></div><div class="flex justify-between text-sm font-extrabold pt-2 border-t border-slate-200 dark:border-slate-700"><span>Est. Total</span><span class="font-mono text-cyan-600">₱${(sub+fee).toLocaleString()}</span></div></div><div class="flex gap-2"><button onclick="clearCart()" class="px-3 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-semibold">Clear</button><button onclick="closeCartDrawer();switchTab('checkout')" class="flex-1 py-2.5 rounded-xl bg-cyan-600 text-white text-xs font-extrabold">Proceed to Checkout →</button></div>`;
+}
+
+function renderCheckout(){
+  const c=$('checkout-container');if(!cart.length){c.innerHTML=`<div class="col-span-full p-10 text-center bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 space-y-3"><p class="text-sm font-bold">Your cart is empty.</p><button onclick="openShop('all')" class="px-5 py-2.5 rounded-xl bg-cyan-600 text-white text-xs font-bold">Go to Shop</button></div>`;return;}
+  const full=currentUser?[currentUser.first,currentUser.middle,currentUser.last].filter(Boolean).join(' '):'',slotOpts=`<option value="">Next Available Delivery Run</option>`+(CONFIG.slots||[]).map(s=>`<option value="${esc(s.id)}">${esc(s.label)}</option>`).join('');
+  c.innerHTML=`<form id="checkout-form" onsubmit="handleCheckoutSubmit(event)" class="lg:col-span-7 bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 space-y-5">
+    <h2 class="text-base font-extrabold">1. Delivery &amp; Contact Information</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <div><label class="block text-xs font-semibold mb-1">Recipient Name *</label><input type="text" id="co-name" required value="${esc(full)}" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"></div>
+      <div><label class="block text-xs font-semibold mb-1">Mobile Number *</label><input type="tel" id="co-phone" required value="${esc(currentUser?.contact||'')}" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm font-mono"></div>
+      <div class="sm:col-span-2"><label class="block text-xs font-semibold mb-1">Email (optional)</label><input type="email" id="co-email" value="${esc(currentUser?.email||'')}" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"></div>
+      <div class="sm:col-span-2"><label class="block text-xs font-semibold mb-1">Delivery Address *</label><input type="text" id="co-address" required oninput="recalcCheckoutSummary()" value="${esc(currentUser?.address||'')}" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"></div>
+    </div>
+    <h2 class="text-base font-extrabold pt-2 border-t border-slate-100 dark:border-slate-800">2. Schedule &amp; Speed</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+      <div><label class="block text-xs font-semibold mb-1">Mode</label><select id="co-mode" onchange="recalcCheckoutSummary()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs"><option value="standard">Standard Delivery</option><option value="express">Priority Express (+₱25)</option></select></div>
+      <div><label class="block text-xs font-semibold mb-1">Date *</label><input type="date" id="co-date" value="${esc(CONFIG.today)}" min="${esc(CONFIG.today)}" max="${esc(CONFIG.maxDate)}" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-mono"></div>
+      <div><label class="block text-xs font-semibold mb-1">Preferred Window</label><select id="co-slot" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs">${slotOpts}</select></div>
+    </div>
+    <h2 class="text-base font-extrabold pt-2 border-t border-slate-100 dark:border-slate-800">3. Payment Method</h2>
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
+      <label class="p-3 rounded-xl border border-slate-200 dark:border-slate-700 flex items-center gap-2"><input type="radio" name="co-pay" value="cod" checked class="accent-cyan-600"><span>Cash on Delivery</span></label>
+      <label class="p-3 rounded-xl border border-slate-200 dark:border-slate-700 flex items-center gap-2"><input type="radio" name="co-pay" value="gcash" class="accent-cyan-600"><span>GCash</span></label>
+      <label class="p-3 rounded-xl border border-slate-200 dark:border-slate-700 flex items-center gap-2"><input type="radio" name="co-pay" value="maya" class="accent-cyan-600"><span>Maya</span></label>
+      <label class="p-3 rounded-xl border border-slate-200 dark:border-slate-700 flex items-center gap-2"><input type="radio" name="co-pay" value="dept_billing" class="accent-cyan-600"><span>NISU Dept Billing</span></label>
+    </div>
+    <label class="flex items-center gap-2.5 p-3 rounded-xl bg-cyan-50/60 dark:bg-cyan-950/30 border border-cyan-200 dark:border-cyan-900 text-xs cursor-pointer"><input type="checkbox" id="co-subscribe" onchange="$('co-sub-freq').classList.toggle('hidden',!this.checked)" class="w-4 h-4 accent-cyan-600"><span>Make primary item a recurring subscription</span><select id="co-sub-freq" class="hidden ml-auto px-2 py-1 rounded border text-xs bg-white dark:bg-slate-800"><option value="weekly">Weekly</option><option value="biweekly">Bi-Weekly</option><option value="monthly">Monthly</option></select></label>
+    <textarea id="co-notes" rows="2" placeholder="Delivery notes..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs"></textarea>
+    <button type="submit" id="btn-co-submit" class="w-full py-3.5 rounded-xl bg-cyan-600 text-white font-extrabold text-sm shadow-lg">Place Order Now</button>
+  </form>
+  <div class="lg:col-span-5 bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 h-fit space-y-4">
+    <h2 class="text-base font-extrabold">Order Summary</h2>
+    <div class="space-y-2 max-h-64 overflow-y-auto">${cart.map(it=>{const p=getProduct(it.id);return`<div class="flex justify-between text-xs"><span>${it.qty}× ${esc(p.name)}</span><span class="font-mono font-bold">₱${(p.price*it.qty).toLocaleString()}</span></div>`;}).join('')}</div>
+    <div class="flex gap-2 pt-2 border-t border-slate-100 dark:border-slate-800"><input type="text" id="co-promo" placeholder="Promo code (e.g. NISU10)" class="flex-1 px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs font-mono uppercase"><button type="button" onclick="recalcCheckoutSummary()" class="px-4 py-2 rounded-xl bg-slate-900 dark:bg-slate-700 text-white text-xs font-bold">Apply</button></div>
+    <div id="co-totals" class="space-y-1.5 text-xs pt-2 border-t border-slate-100 dark:border-slate-800"></div>
+  </div>`;
+  recalcCheckoutSummary();
+}
+function recalcCheckoutSummary(){
+  const box=$('co-totals');if(!box)return;
+  const sub=cart.reduce((s,it)=>s+getProduct(it.id).price*it.qty,0),addr=$('co-address')?.value||'',mode=$('co-mode')?.value||'standard';
+  let fee=addr.toLowerCase().includes('nisu')||sub>=300?0:20;if(mode==='express')fee+=25;
+  const code=($('co-promo')?.value||'').trim().toUpperCase();let disc=0,msg='';
+  if(code){const pr=promotions.find(x=>x.code.toUpperCase()===code&&Number(x.is_active)===1);if(!pr)msg=`<div class="text-[11px] text-rose-500">Code "${esc(code)}" not found.</div>`;else if(sub<Number(pr.min_order))msg=`<div class="text-[11px] text-amber-600">Min ₱${pr.min_order} required.</div>`;else{disc=pr.discount_type==='percent'?Math.round(sub*(Number(pr.discount_value)/100)*100)/100:(pr.discount_type==='delivery'?Math.min(fee,Number(pr.discount_value)):Math.min(sub,Number(pr.discount_value)));msg=`<div class="text-[11px] text-emerald-600">Promo ${esc(pr.code)} applied (-₱${disc.toLocaleString()})</div>`;}}
+  box.innerHTML=`${msg}<div class="flex justify-between"><span class="text-slate-500">Subtotal</span><span class="font-mono font-bold">₱${sub.toLocaleString()}</span></div><div class="flex justify-between"><span class="text-slate-500">Delivery Fee</span><span class="font-mono font-bold">${fee===0?'FREE':'₱'+fee}</span></div>${disc>0?`<div class="flex justify-between text-emerald-600"><span>Discount</span><span class="font-mono font-bold">-₱${disc.toLocaleString()}</span></div>`:''}<div class="flex justify-between text-base font-extrabold pt-2 border-t border-slate-200 dark:border-slate-700"><span>Total</span><span class="font-mono text-cyan-600">₱${Math.max(0,sub+fee-disc).toLocaleString()}</span></div>`;
+}
+async function handleCheckoutSubmit(e){
+  e.preventDefault();const btn=$('btn-co-submit');btn.disabled=true;
+  try{
+    const pay=document.querySelector('input[name="co-pay"]:checked')?.value||'cod';
+    const res=await apiCall('create_order',{items:cart,name:$('co-name').value.trim(),phone:$('co-phone').value.trim(),email:$('co-email').value.trim(),address:$('co-address').value.trim(),deliveryMode:$('co-mode').value,date:$('co-date').value,slotId:$('co-slot').value,paymentMethod:pay,promoCode:$('co-promo').value.trim(),notes:$('co-notes').value.trim(),subscribe:$('co-subscribe').checked,subFrequency:$('co-sub-freq').value});
+    if(!res.success){showToast(res.error||'Checkout failed.',true);return;}
+    clearCart();await Promise.all([reloadCatalog(),refreshAllData()]);showToast(res.message);$('lookup-ref').value=res.order_id;switchTab('track');lookupReference();
+  }finally{btn.disabled=false;}
+}
+
+function openAccountTab(t){currentAccountTab=t;if(activeTab!=='account')switchTab('account');else renderAccountTab();}
+async function renderAccountTab(){
+  if(!currentUser)return;
+  document.querySelectorAll('.acct-tab').forEach(b=>{const on=b.dataset.acct===currentAccountTab;['bg-white','dark:bg-slate-700','text-cyan-700','dark:text-cyan-300','shadow-sm'].forEach(c=>b.classList.toggle(c,on));});
+  const panel=$('account-panel');
+  if(currentAccountTab==='orders'){
+    const[oR,bR]=await Promise.all([apiCall('get_orders'),apiCall('get_bookings')]);cachedOrders=oR.success?oR.orders:[];cachedBookings=bR.success?bR.bookings:[];
+    panel.innerHTML=`<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 space-y-4"><div class="flex justify-between"><h2 class="text-base font-extrabold">E-Commerce Orders</h2><button onclick="openShop('all')" class="text-xs font-bold text-cyan-600">+ Shop</button></div>${cachedOrders.length?cachedOrders.map(o=>`<div class="p-4 rounded-2xl border border-slate-200 dark:border-slate-800 space-y-1"><div class="flex justify-between"><span class="font-mono text-xs font-extrabold text-cyan-600">${esc(o.order_id)}</span><span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 dark:bg-slate-800 uppercase">${esc(o.status.replace(/_/g,' '))}</span></div><div class="text-xs font-semibold">${o.items.map(i=>`${i.quantity}× ${esc(i.product_name)}`).join(', ')}</div><div class="text-[11px] text-slate-500">${esc(o.delivery_address)} · ${esc(fmtDate(o.delivery_date))} · <strong>₱${o.total_amount.toLocaleString()}</strong></div></div>`).join(''):'<p class="text-xs text-slate-400">No orders yet.</p>'}</div>
+    <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 space-y-4"><div class="flex justify-between"><h2 class="text-base font-extrabold">Refill Slot Bookings</h2><button onclick="switchTab('booking')" class="text-xs font-bold text-cyan-600">+ Book Slot</button></div>${cachedBookings.length?cachedBookings.map(b=>`<div class="p-4 rounded-2xl border border-slate-200 dark:border-slate-800 flex justify-between text-xs"><div><span class="font-mono font-bold text-cyan-600">${esc(b.id)}</span> · <strong>${b.count}× ${esc(b.productName)}</strong><div class="text-[11px] text-slate-500">${esc(fmtDate(b.date))} · ${esc(b.slotLabel)}</div></div><span class="px-2 py-0.5 rounded text-[11px] font-bold ${STATUS_BADGE[b.status]||''}">${esc(STATUS_LABEL[b.status]||b.status)}</span></div>`).join(''):'<p class="text-xs text-slate-400">No slot bookings yet.</p>'}</div>`;
+  }else if(currentAccountTab==='subscriptions'){
+    const sR=await apiCall('get_subscriptions');cachedSubscriptions=sR.success?sR.subscriptions:[];
+    const rOpts=catalog.filter(p=>p.shop_category==='water-refills'||p.shop_category==='bottled-water').map(p=>`<option value="${esc(p.id)}">${esc(p.name)} (₱${p.price})</option>`).join(''),sOpts=(CONFIG.slots||[]).map(s=>`<option value="${esc(s.id)}">${esc(s.label)}</option>`).join('');
+    panel.innerHTML=`<div class="grid grid-cols-1 lg:grid-cols-12 gap-6"><form onsubmit="handleCreateSub(event)" class="lg:col-span-5 bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 space-y-3 h-fit"><h2 class="text-base font-extrabold">New Recurring Plan</h2><select id="sub-prod" class="w-full px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs">${rOpts}</select><div class="grid grid-cols-2 gap-2"><input type="number" id="sub-qty" min="1" max="30" value="3" class="px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs font-mono"><select id="sub-freq" class="px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs"><option value="weekly">Weekly</option><option value="biweekly">Bi-Weekly</option><option value="monthly">Monthly</option></select></div><div class="grid grid-cols-2 gap-2"><input type="date" id="sub-date" value="${esc(CONFIG.tomorrow||CONFIG.today)}" min="${esc(CONFIG.today)}" class="px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs font-mono"><select id="sub-slot" class="px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs">${sOpts}</select></div><input type="text" id="sub-addr" required value="${esc(currentUser.address||'')}" class="w-full px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs"><button type="submit" class="w-full py-2.5 rounded-xl bg-cyan-600 text-white text-xs font-bold">Activate Subscription</button></form><div class="lg:col-span-7 bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 space-y-3"><h2 class="text-base font-extrabold">Your Plans</h2>${cachedSubscriptions.length?cachedSubscriptions.map(s=>`<div class="p-4 rounded-2xl border border-slate-200 dark:border-slate-800 flex flex-wrap justify-between gap-2 text-xs"><div><div class="font-bold">${s.quantity}× ${esc(s.product_name)} (${esc(s.frequency)})</div><div class="text-[11px] text-slate-500">Next: ${esc(fmtDate(s.next_delivery_date))} · ${esc(s.slot_label)}</div></div><div class="flex items-center gap-2"><span class="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase bg-slate-100 dark:bg-slate-800">${esc(s.status)}</span>${s.status==='active'?`<button onclick="setSubStatus('${esc(s.sub_id)}','paused')" class="px-2 py-1 rounded border border-amber-300 text-amber-600 text-[11px]">Pause</button>`:''}${s.status==='paused'?`<button onclick="setSubStatus('${esc(s.sub_id)}','active')" class="px-2 py-1 rounded border border-emerald-300 text-emerald-600 text-[11px]">Resume</button>`:''}${s.status!=='cancelled'?`<button onclick="setSubStatus('${esc(s.sub_id)}','cancelled')" class="px-2 py-1 rounded border border-rose-300 text-rose-600 text-[11px]">Cancel</button>`:''}</div></div>`).join(''):'<p class="text-xs text-slate-400">No subscriptions yet.</p>'}</div></div>`;
+  }else if(currentAccountTab==='wishlist'){
+    const items=catalog.filter(p=>wishlist.includes(p.id));
+    panel.innerHTML=`<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 space-y-4"><h2 class="text-base font-extrabold">Saved Products (${items.length})</h2>${items.length?`<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">${items.map(productCardHtml).join('')}</div>`:'<p class="text-xs text-slate-400">No saved products yet.</p>'}</div>`;
+  }else if(currentAccountTab==='profile'){
+    const aR=await apiCall('get_addresses');cachedAddresses=aR.success?aR.addresses:[];
+    panel.innerHTML=`<div class="grid grid-cols-1 lg:grid-cols-12 gap-6"><form onsubmit="handleProfileUpdate(event)" class="lg:col-span-6 bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 space-y-3"><h2 class="text-base font-extrabold">Profile</h2><div class="grid grid-cols-3 gap-2"><input type="text" id="prof-first" value="${esc(currentUser.first)}" required class="px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs"><input type="text" id="prof-middle" value="${esc(currentUser.middle)}" class="px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs"><input type="text" id="prof-last" value="${esc(currentUser.last)}" required class="px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs"></div><input type="tel" id="prof-contact" value="${esc(currentUser.contact)}" required class="w-full px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs font-mono"><input type="text" id="prof-addr" value="${esc(currentUser.address)}" required class="w-full px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs"><button type="submit" class="px-5 py-2.5 rounded-xl bg-cyan-600 text-white text-xs font-bold">Save Profile</button></form><div class="lg:col-span-6 bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 space-y-3"><h2 class="text-base font-extrabold">Saved Addresses</h2><form onsubmit="handleSaveAddress(event)" class="grid grid-cols-2 gap-2"><input type="text" id="addr-label" placeholder="Label" class="px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs"><input type="tel" id="addr-phone" value="${esc(currentUser.contact)}" class="px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs font-mono"><input type="text" id="addr-full" required placeholder="Full address" class="col-span-2 px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs"><button type="submit" class="col-span-2 py-2 rounded-xl bg-slate-900 dark:bg-cyan-600 text-white text-xs font-bold">+ Add Address</button></form><div class="space-y-2">${cachedAddresses.map(a=>`<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 flex justify-between text-xs"><div><strong>${esc(a.label)}</strong> · ${esc(a.phone)}<div class="text-[11px] text-slate-500">${esc(a.address)}</div></div><button onclick="deleteAddress(${a.address_id})" class="text-rose-500 text-[11px]">Delete</button></div>`).join('')}</div></div></div>`;
+  }else if(currentAccountTab==='notifications'){
+    await updateOutboxUI();
+    panel.innerHTML=`<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 space-y-3"><h2 class="text-base font-extrabold">My Notifications</h2>${cachedNotifications.length?cachedNotifications.map(n=>`<div class="py-2.5 border-b border-slate-100 dark:border-slate-800 text-xs"><div class="flex justify-between font-bold"><span>${esc(n.type)}</span><span class="font-mono text-[10px] text-slate-400">${esc(String(n.time).slice(0,16))}</span></div><p class="font-mono text-slate-600 dark:text-slate-300">${esc(n.text)}</p></div>`).join(''):'<p class="text-xs text-slate-400">No notifications yet.</p>'}</div>`;
+  }
+}
+async function handleCreateSub(e){e.preventDefault();const res=await apiCall('create_subscription',{product_id:$('sub-prod').value,quantity:parseInt($('sub-qty').value)||1,frequency:$('sub-freq').value,next_delivery_date:$('sub-date').value,preferred_slot:$('sub-slot').value,delivery_address:$('sub-addr').value.trim()});showToast(res.success?res.message:(res.error||'Failed.'),!res.success);if(res.success)renderAccountTab();}
+async function setSubStatus(id,st){const res=await apiCall('update_subscription',{sub_id:id,status:st});showToast(res.success?res.message:(res.error||'Failed.'),!res.success);if(res.success)renderAccountTab();}
+async function handleProfileUpdate(e){e.preventDefault();const res=await apiCall('update_profile',{first:$('prof-first').value.trim(),middle:$('prof-middle').value.trim(),last:$('prof-last').value.trim(),contact:$('prof-contact').value.trim(),address:$('prof-addr').value.trim()});if(res.success){currentUser=res.user;applyUserHeader();}showToast(res.success?res.message:(res.error||'Failed.'),!res.success);}
+async function handleSaveAddress(e){e.preventDefault();const res=await apiCall('save_address',{label:$('addr-label').value.trim()||'Saved',phone:$('addr-phone').value.trim(),address:$('addr-full').value.trim()});showToast(res.success?res.message:(res.error||'Failed.'),!res.success);if(res.success)renderAccountTab();}
+async function deleteAddress(id){await apiCall('delete_address',{address_id:id});renderAccountTab();}
+async function toggleWishlist(pid,reopen=false){if(!currentUser){pendingAuthAction=()=>toggleWishlist(pid,reopen);openAuthModal('login');showToast('Sign in to save products.');return;}const res=await apiCall('toggle_wishlist',{product_id:pid});if(res.success){wishlist=res.wishlist||[];updateWishlistBadge();showToast(res.saved?'Saved to wishlist!':'Removed.');if(activeTab==='home')renderHome();if(activeTab==='shop')renderShopGrid();if(reopen)openProduct(pid);if(activeTab==='account'&&currentAccountTab==='wishlist')renderAccountTab();}}
+function updateWishlistBadge(){const b=$('wishlist-badge');if(!b)return;b.textContent=wishlist.length;b.classList.toggle('hidden',wishlist.length===0);}
+
+function openAdminTab(t){currentAdminTab=t;renderAdminTab();}
+async function renderAdminTab(){
+  if(!isStaff())return;
+  document.querySelectorAll('.adm-tab').forEach(b=>{const on=b.dataset.adm===currentAdminTab;['bg-white','dark:bg-slate-700','text-cyan-700','dark:text-cyan-300','shadow-sm'].forEach(c=>b.classList.toggle(c,on));});
+  const panel=$('admin-panel');
+  if(currentAdminTab==='reports'){
+    const res=await apiCall('admin_get_reports');if(!res.success)return;const s=res.stats;
+    panel.innerHTML=`<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">${[['Order Revenue','₱'+Number(s.orderRevenue).toLocaleString(),'text-emerald-600'],['E-Com Orders',s.orderCount,''],['Pending Orders',s.pendingOrders,'text-amber-600'],['Refill Slots',s.bookingCount,'text-cyan-600'],['Active Plans',s.activeSubs,'text-indigo-600'],['Users',s.customerCount,'']].map(c=>`<div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800"><div class="text-[10px] uppercase text-slate-400 font-bold">${c[0]}</div><div class="text-xl font-extrabold font-mono mt-1 ${c[2]}">${c[1]}</div></div>`).join('')}</div>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6"><div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 space-y-3"><div class="flex justify-between"><h2 class="text-sm font-extrabold">Top Selling Products</h2><button onclick="exportSalesCsv()" class="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-cyan-600 text-white text-[11px] font-bold">Export CSV</button></div>${res.topProducts.length?res.topProducts.map(tp=>`<div class="flex justify-between text-xs py-1.5 border-b border-slate-100 dark:border-slate-800"><span>${esc(tp.product_name)}</span><span class="font-mono font-bold">${tp.units} sold · ₱${Number(tp.revenue).toLocaleString()}</span></div>`).join(''):'<p class="text-xs text-slate-400">No sales yet.</p>'}</div><div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 space-y-3"><h2 class="text-sm font-extrabold">Low Stock Alerts (≤ 25)</h2>${res.lowStock.length?res.lowStock.map(ls=>`<div class="flex justify-between text-xs py-1.5 border-b border-slate-100 dark:border-slate-800"><span>${esc(ls.name)}</span><span class="font-mono font-bold text-rose-500">${ls.stock_qty} left</span></div>`).join(''):'<p class="text-xs text-emerald-600">All items well-stocked.</p>'}</div></div>`;
+  }else if(currentAdminTab==='orders'){
+    const res=await apiCall('get_orders');cachedOrders=res.success?res.orders:[];
+    panel.innerHTML=`<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 space-y-3"><div class="flex justify-between"><h2 class="text-base font-extrabold">All E-Commerce Orders</h2><button onclick="switchTab('dispatch')" class="text-xs font-bold text-cyan-600">Refill Dispatch Board →</button></div>${cachedOrders.length?cachedOrders.map(o=>`<div class="p-4 rounded-2xl border border-slate-200 dark:border-slate-800 flex flex-wrap justify-between gap-3 text-xs"><div><div><span class="font-mono font-extrabold text-cyan-600">${esc(o.order_id)}</span> · <strong>${esc(o.customer_name)}</strong> (${esc(o.contact_phone)})</div><div>${o.items.map(i=>`${i.quantity}× ${esc(i.product_name)}`).join(', ')} — <strong class="font-mono">₱${o.total_amount.toLocaleString()}</strong></div><div class="text-[11px] text-slate-500">${esc(o.delivery_address)} · ${esc(fmtDate(o.delivery_date))}</div></div><select onchange="adminChangeOrderStatus('${esc(o.order_id)}',this.value)" ${(o.status==='completed'||o.status==='cancelled')?'disabled':''} class="px-3 py-1.5 rounded-xl border bg-slate-50 dark:bg-slate-800 text-xs font-bold h-fit">${['pending','preparing','out_for_delivery','completed','cancelled'].map(st=>`<option value="${st}" ${o.status===st?'selected':''}>${st.replace(/_/g,' ').toUpperCase()}</option>`).join('')}</select></div>`).join(''):'<p class="text-xs text-slate-400">No orders yet.</p>'}</div>`;
+  }else if(currentAdminTab==='products'){
+    const res=await apiCall('get_catalog',null,'&all=1'),allP=res.success?res.catalog:catalog;
+    panel.innerHTML=`<div class="grid grid-cols-1 lg:grid-cols-12 gap-6"><form onsubmit="handleAdminSaveProduct(event)" class="lg:col-span-4 bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 space-y-3 h-fit"><h2 class="text-base font-extrabold">Add / Edit Product</h2><input type="hidden" id="adm-pid"><input type="text" id="adm-pname" required placeholder="Product Name *" class="w-full px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs"><div class="grid grid-cols-2 gap-2"><select id="adm-pcat" class="px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs"><option value="bottled-water">Bottled Water</option><option value="water-refills">Water Refills</option><option value="dispensers">Dispensers</option><option value="accessories">Accessories</option></select><input type="text" id="adm-psize" value="500 mL" class="px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs"></div><div class="grid grid-cols-3 gap-2"><input type="number" step="0.01" id="adm-pprice" required placeholder="₱" class="px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs font-mono"><input type="number" id="adm-pstock" value="50" required class="px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs font-mono"><input type="text" id="adm-punit" value="item" class="px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs"></div><textarea id="adm-pdesc" rows="2" placeholder="Description" class="w-full px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs"></textarea><div class="flex gap-4 text-xs"><label><input type="checkbox" id="adm-pfeat" checked> Featured</label><label><input type="checkbox" id="adm-pactive" checked> Active</label></div><div class="flex gap-2"><button type="submit" class="flex-1 py-2.5 rounded-xl bg-cyan-600 text-white text-xs font-bold">Save</button><button type="button" onclick="$('adm-pid').value='';$('adm-pname').value='';" class="px-3 py-2.5 rounded-xl border text-xs">New</button></div></form><div class="lg:col-span-8 bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 space-y-2 max-h-[600px] overflow-y-auto"><h2 class="text-base font-extrabold mb-2">Catalog (${allP.length})</h2>${allP.map(p=>`<div class="p-3 rounded-xl border border-slate-200 dark:border-slate-800 flex justify-between items-center text-xs"><div><strong>${esc(p.name)}</strong><div class="text-[11px] text-slate-500">${esc(p.shop_category)} · ₱${p.price} · Stock: <strong>${p.stock_qty}</strong></div></div><button onclick='fillAdminProduct(${JSON.stringify(p).replace(/'/g,"&#39;")})' class="px-3 py-1 rounded-lg border font-bold">Edit</button></div>`).join('')}</div></div>`;
+  }else if(currentAdminTab==='promos'){
+    const res=await apiCall('get_catalog',null,'&all=1'),allPr=res.success?res.promos:promotions;
+    panel.innerHTML=`<div class="grid grid-cols-1 lg:grid-cols-12 gap-6"><form onsubmit="handleAdminSavePromo(event)" class="lg:col-span-5 bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 space-y-3 h-fit"><h2 class="text-base font-extrabold">Create / Update Promo</h2><input type="text" id="pr-code" required placeholder="CODE" class="w-full px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs font-mono uppercase"><input type="text" id="pr-title" required placeholder="Title" class="w-full px-3 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs"><div class="grid grid-cols-3 gap-2"><select id="pr-type" class="px-2 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs"><option value="percent">% Off</option><option value="fixed">₱ Fixed</option><option value="delivery">Free Delivery</option></select><input type="number" id="pr-val" value="10" required class="px-2 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs font-mono"><input type="number" id="pr-min" value="200" class="px-2 py-2 rounded-xl border bg-white dark:bg-slate-800 text-xs font-mono"></div><label class="flex items-center gap-2 text-xs"><input type="checkbox" id="pr-active" checked>Active</label><button type="submit" class="w-full py-2.5 rounded-xl bg-cyan-600 text-white text-xs font-bold">Save Promo</button></form><div class="lg:col-span-7 bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 space-y-2"><h2 class="text-base font-extrabold">Promotions</h2>${allPr.map(pr=>`<div class="p-3 rounded-xl border border-slate-200 dark:border-slate-800 flex justify-between text-xs"><div><span class="font-mono font-bold text-cyan-600">${esc(pr.code)}</span> · <strong>${esc(pr.title)}</strong></div><span class="px-2 py-0.5 rounded text-[10px] font-bold ${Number(pr.is_active)?'bg-emerald-100 text-emerald-700':'bg-slate-200 text-slate-600'}">${Number(pr.is_active)?'Active':'Inactive'}</span></div>`).join('')}</div></div>`;
+  }else if(currentAdminTab==='customers'){
+    const res=await apiCall('admin_get_customers');if(!res.success)return;adminCustomers=res.customers||[];adminMessages=res.messages||[];
+    panel.innerHTML=`<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 space-y-3"><h2 class="text-base font-extrabold">Users (${adminCustomers.length})</h2><div class="space-y-2 max-h-96 overflow-y-auto">${adminCustomers.map(u=>`<div class="p-3 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-wrap justify-between gap-2 text-xs"><div><strong>${esc(u.first_name)} ${esc(u.last_name)}</strong> <span class="font-mono text-slate-400">@${esc(u.username)}</span> · Orders: ${u.order_count} · Slots: ${u.booking_count}</div>${isAdmin()&&String(u.id)!==String(currentUser.id)?`<select onchange="adminUpdateUser(${u.id},this.value,${u.is_active?1:0})" class="px-2 py-1 rounded border text-[11px] bg-slate-50 dark:bg-slate-800">${['customer','staff','dispatcher','driver','admin'].map(r=>`<option value="${r}" ${u.role===r?'selected':''}>${r}</option>`).join('')}</select>`:`<span class="font-mono">${esc(u.role)}</span>`}</div>`).join('')}</div></div><div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 space-y-3"><h2 class="text-base font-extrabold">Support Inquiries (${adminMessages.length})</h2>${adminMessages.length?adminMessages.map(m=>`<div class="p-3 rounded-xl border border-slate-200 dark:border-slate-800 flex justify-between gap-3 text-xs"><div><strong>${esc(m.subject)}</strong> (${esc(m.name)} · ${esc(m.email)})<p class="text-slate-500 mt-1">${esc(m.message)}</p></div>${m.status==='new'?`<button onclick="resolveInquiry(${m.message_id})" class="px-2.5 py-1 rounded bg-emerald-600 text-white text-[10px] font-bold h-fit">Resolve</button>`:'<span class="text-[10px] text-emerald-600 font-bold">Resolved</span>'}</div>`).join(''):'<p class="text-xs text-slate-400">No inquiries yet.</p>'}</div>`;
+  }
+}
+function fillAdminProduct(p){$('adm-pid').value=p.id;$('adm-pname').value=p.name;$('adm-pcat').value=p.shop_category;$('adm-psize').value=p.size_label;$('adm-pprice').value=p.price;$('adm-pstock').value=p.stock_qty;$('adm-punit').value=p.unit;$('adm-pdesc').value=p.description||'';$('adm-pfeat').checked=!!p.featured;$('adm-pactive').checked=!!p.is_active;}
+async function handleAdminSaveProduct(e){e.preventDefault();const res=await apiCall('admin_save_product',{product_id:$('adm-pid').value,name:$('adm-pname').value.trim(),shop_category:$('adm-pcat').value,size_label:$('adm-psize').value.trim(),price:parseFloat($('adm-pprice').value),stock_qty:parseInt($('adm-pstock').value),unit:$('adm-punit').value.trim(),description:$('adm-pdesc').value.trim(),featured:$('adm-pfeat').checked,is_active:$('adm-pactive').checked});showToast(res.success?res.message:(res.error||'Failed.'),!res.success);if(res.success){await reloadCatalog();renderAdminTab();}}
+async function handleAdminSavePromo(e){e.preventDefault();const res=await apiCall('admin_save_promo',{code:$('pr-code').value.trim(),title:$('pr-title').value.trim(),discount_type:$('pr-type').value,discount_value:parseFloat($('pr-val').value),min_order:parseFloat($('pr-min').value)||0,is_active:$('pr-active').checked});showToast(res.success?res.message:(res.error||'Failed.'),!res.success);if(res.success){await reloadCatalog();renderAdminTab();}}
+async function adminChangeOrderStatus(id,st){const res=await apiCall('update_order_status',{id,status:st});showToast(res.success?res.message:(res.error||'Failed.'),!res.success);if(res.success)renderAdminTab();}
+async function adminUpdateUser(id,role,act){const res=await apiCall('admin_update_user',{user_id:id,role,is_active:act});showToast(res.success?res.message:(res.error||'Failed.'),!res.success);if(res.success)renderAdminTab();}
+async function resolveInquiry(id){await apiCall('admin_resolve_message',{message_id:id});renderAdminTab();}
+async function exportSalesCsv(){const res=await apiCall('get_orders');if(!res.success||!res.orders.length){showToast('No orders to export.',true);return;}const rows=[['Order ID','Customer','Phone','Address','Date','Payment','Total','Status']];res.orders.forEach(o=>rows.push([o.order_id,o.customer_name,o.contact_phone,o.delivery_address,o.delivery_date,o.payment_method,o.total_amount,o.status]));const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([rows.map(r=>r.map(c=>`"${String(c).replace(/"/g,'""')}"`).join(',')).join('\n')],{type:'text/csv'}));a.download=`nisu-water-orders-${CONFIG.today}.csv`;a.click();}
+
+function openAuthModal(mode='login'){showAuthMode(mode);const m=$('auth-modal');m.classList.remove('hidden');m.classList.add('flex');}
+function closeAuthModal(){const m=$('auth-modal');m.classList.add('hidden');m.classList.remove('flex');}
+function showAuthMode(mode){const L=mode==='login';$('login-form').classList.toggle('hidden',!L);$('register-form').classList.toggle('hidden',L);const on=['bg-white','dark:bg-slate-700','text-cyan-700','shadow-sm'],off=['text-slate-600','dark:text-slate-400'],tl=$('auth-tab-login'),tr=$('auth-tab-register');[tl,tr].forEach(t=>t.classList.remove(...on,...off));(L?tl:tr).classList.add(...on);(L?tr:tl).classList.add(...off);$('login-error').classList.add('hidden');$('register-error').classList.add('hidden');}
+function showFormError(id,msg){const el=$(id);el.textContent=msg;el.classList.remove('hidden');}
+function togglePw(id,btn){const i=$(id),s=i.type==='password';i.type=s?'text':'password';btn.querySelector('.eye-open').classList.toggle('hidden',s);btn.querySelector('.eye-closed').classList.toggle('hidden',!s);}
+function sanitizeDigits(el){const c=el.value.replace(/\D/g,'').slice(0,11);if(el.value!==c)el.value=c;}
+function blockNonDigitKeys(e){if(['Backspace','Delete','Tab','ArrowLeft','ArrowRight','Home','End','Enter'].includes(e.key)||e.ctrlKey||e.metaKey)return;if(!/^[0-9]$/.test(e.key))e.preventDefault();}
+function onRegAddressChange(){const o=$('reg-address').value==='__others__',b=$('reg-address-other');b.classList.toggle('hidden',!o);if(o)b.focus();else b.value='';}
+const PW_RULES={len:p=>p.length>=8,upper:p=>/[A-Z]/.test(p),lower:p=>/[a-z]/.test(p),num:p=>/[0-9]/.test(p),sym:p=>/[^A-Za-z0-9]/.test(p)};
+function evaluatePassword(p){const r={};let s=0;Object.keys(PW_RULES).forEach(k=>{r[k]=PW_RULES[k](p);if(r[k])s++;});return{rules:r,score:s};}
+function updatePasswordStrength(){const pw=$('reg-password').value,{rules,score}=evaluatePassword(pw),lvls=[{label:'—',color:'bg-slate-200',text:'text-slate-400'},{label:'Very Weak',color:'bg-rose-500',text:'text-rose-500'},{label:'Weak',color:'bg-orange-500',text:'text-orange-500'},{label:'Fair',color:'bg-amber-500',text:'text-amber-500'},{label:'Good',color:'bg-lime-500',text:'text-lime-600'},{label:'Strong',color:'bg-emerald-500',text:'text-emerald-500'}],lv=pw.length===0?lvls[0]:lvls[Math.max(1,score)],cc=['bg-slate-200','dark:bg-slate-700','bg-rose-500','bg-orange-500','bg-amber-500','bg-lime-500','bg-emerald-500'];document.querySelectorAll('#strength-bars .strength-seg').forEach((seg,i)=>{seg.classList.remove(...cc);seg.classList.add(pw.length>0&&i<score?lv.color:'bg-slate-200');});const lb=$('strength-label');lb.textContent=lv.label;lb.className='text-[11px] font-bold '+lv.text;document.querySelectorAll('#strength-checklist li').forEach(li=>{const ok=rules[li.dataset.rule];li.classList.toggle('text-emerald-600',ok);li.classList.toggle('text-slate-400',!ok);li.querySelector('.mark').textContent=ok?'✓':'○';});}
+function checkPasswordMatch(){const pw=$('reg-password').value,cf=$('reg-confirm').value,m=$('match-msg');if(!cf){m.textContent='';return;}m.textContent=pw===cf?'✓ Passwords match':'✕ Passwords do not match';m.className='text-[11px] mt-1 h-4 '+(pw===cf?'text-emerald-600':'text-rose-500');}
+function openPolicy(e){if(e)e.preventDefault();const m=$('policy-modal');m.classList.remove('hidden');m.classList.add('flex');}
+function closePolicy(){const m=$('policy-modal');m.classList.add('hidden');m.classList.remove('flex');}
+function acceptPolicy(){if($('reg-agree'))$('reg-agree').checked=true;closePolicy();}
+
+async function handleRegister(e){
+  e.preventDefault();const u=$('reg-username').value.trim(),f=$('reg-first').value.trim(),m=$('reg-middle').value.trim(),l=$('reg-last').value.trim(),c=$('reg-contact').value.trim(),em=$('reg-email').value.trim(),aSel=$('reg-address').value,aO=$('reg-address-other').value.trim(),pw=$('reg-password').value,cf=$('reg-confirm').value;
+  if(!/^[A-Za-z0-9._]{4,20}$/.test(u))return showFormError('register-error','Username: 4–20 chars.');
+  if(!f||!l)return showFormError('register-error','First and last name required.');
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em))return showFormError('register-error','Valid email required.');
+  if(!/^09\d{9}$/.test(c))return showFormError('register-error','Mobile must be 11 digits starting with 09.');
+  if(!aSel||(aSel==='__others__'&&aO.length<5))return showFormError('register-error','Address required.');
+  if(!Object.values(evaluatePassword(pw).rules).every(Boolean))return showFormError('register-error','Password too weak.');
+  if(pw!==cf)return showFormError('register-error','Passwords do not match.');
+  if(!$('reg-agree').checked)return showFormError('register-error','Agree to policy.');
+  const btn=$('btn-reg-submit');btn.disabled=true;
+  try{const res=await apiCall('register',{username:u,first:f,middle:m,last:l,contact:c,email:em,address:aSel==='__others__'?aO:aSel,password:pw,agree:true});if(!res.success)return showFormError('register-error',res.error||'Failed.');showToast(res.message);$('register-form').reset();updatePasswordStrength();checkPasswordMatch();onRegAddressChange();$('login-username').value=u;showAuthMode('login');}finally{btn.disabled=false;}
+}
+async function handleLogin(e){
+  e.preventDefault();const btn=$('btn-login-submit');btn.disabled=true;
+  try{const res=await apiCall('login',{username:$('login-username').value.trim(),password:$('login-password').value});if(!res.success)return showFormError('login-error',res.error||'Invalid.');currentUser=res.user;wishlist=res.wishlist||[];$('login-password').value='';closeAuthModal();applyUserState();showToast(`Welcome, ${currentUser.first}!`);if(pendingAuthAction){const fn=pendingAuthAction;pendingAuthAction=null;fn();}}finally{btn.disabled=false;}
+}
+async function handleLogout(){await apiCall('logout',{});currentUser=null;wishlist=[];cachedBookings=[];cachedOrders=[];cachedNotifications=[];stopSim();stopPolling();applyUserState();switchTab('home');showToast('Logged out.');}
+function applyUserHeader(){const g=!currentUser;$('header-guest-btns').classList.toggle('hidden',!g);$('header-user-btns').classList.toggle('hidden',g);$('header-user-btns').classList.toggle('flex',!g);if(currentUser){$('user-avatar-init').textContent=(currentUser.first?.[0]||'U').toUpperCase();$('user-chip-name').textContent=[currentUser.first,currentUser.middle,currentUser.last].filter(Boolean).join(' ');$('user-chip-username').textContent='@'+currentUser.username+(isStaff()?' · '+currentUser.role:'');}document.querySelectorAll('.staff-only').forEach(el=>el.classList.toggle('role-hidden',!isStaff()));document.querySelectorAll('.admin-only').forEach(el=>el.classList.toggle('role-hidden',!(isAdmin()&&CONFIG.allowReset)));updateWishlistBadge();}
+function applyUserState(){applyUserHeader();if(currentUser){const fn=[currentUser.first,currentUser.middle,currentUser.last].filter(Boolean).join(' ');if($('cust-name'))$('cust-name').value=fn;if($('cust-phone'))$('cust-phone').value=currentUser.contact?fmtPhone(currentUser.contact):'';if($('cust-email'))$('cust-email').value=currentUser.email||'';if($('cust-address'))$('cust-address').value=currentUser.address||'';refreshAllData();startPolling();}else if($('track-logged-section'))$('track-logged-section').classList.add('hidden');}
+
+function populateBookingProductSelect(){const s=$('cust-product');if(!s)return;const g={};(CONFIG.products||[]).forEach(p=>{if(!g[p.category])g[p.category]=[];g[p.category].push(p);});s.innerHTML=Object.entries(g).map(([c,l])=>`<optgroup label="${esc(c)}">${l.map(p=>`<option value="${esc(p.id)}">${esc(p.name)} — ₱${p.price}/${esc(p.unit)}</option>`).join('')}</optgroup>`).join('');updateProductSummary();}
+function updateProductSummary(){const s=$('cust-product');if(!s)return;const p=getProduct(s.value),q=Math.max(1,parseInt($('cust-count').value)||1);$('cust-unit-label').textContent=`${p.unit}(s)`;$('cust-price-summary').textContent=`₱${Number(p.price).toLocaleString()} / ${p.unit} · Est. Total: ₱${(Number(p.price)*q).toLocaleString()}`;}
+function applyQuickLocation(v){if(v)$('cust-address').value=v;}
+function adjustCount(n){const e=$('cust-count');e.value=Math.max(1,Math.min(CONFIG.maxJugs||50,(parseInt(e.value)||1)+n));updateProductSummary();}
+function onBookingDateChange(){selectedSlot=null;loadSlots();}
+function switchToTomorrow(){if(!CONFIG.tomorrow)return;$('cust-date').value=CONFIG.tomorrow;onBookingDateChange();}
+async function loadSlots(){const d=$('cust-date')?.value;if(!d)return;const res=await apiCall('get_slots',null,'&date='+encodeURIComponent(d));if(!res.success)return;slotState=res.slots;const sel=slotState.find(s=>s.id===selectedSlot);if(!sel||sel.state!=='open')selectedSlot=null;renderSlotGrid();}
+function renderSlotGrid(){
+  $('booking-slot-grid').innerHTML=slotState.map(s=>{const open=s.state==='open',isSel=selectedSlot===s.id,cls=isSel?'border-cyan-600 bg-cyan-50 dark:bg-cyan-950/30 ring-2 ring-cyan-500/30':open?'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-cyan-400':'border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-800/40 opacity-60 cursor-not-allowed',badge=s.mine?['Yours','bg-cyan-100 text-cyan-800']:s.state==='booked'?['Booked','bg-rose-100 text-rose-800']:s.state==='past'?['Past','bg-slate-200 text-slate-600']:s.state==='closed'?['Closed','bg-slate-200 text-slate-600']:['Open','bg-emerald-100 text-emerald-800'];return`<button type="button" data-slot="${esc(s.id)}" class="text-left p-3 rounded-2xl border ${cls}"><div class="flex justify-between text-xs font-bold"><span>${esc(s.label)}</span><span class="text-[10px] font-mono px-1.5 py-0.5 rounded ${badge[1]}">${badge[0]}</span></div><div class="text-[11px] text-slate-400 mt-1">${s.mine?'Your booking':s.state==='booked'?'Reserved':s.state==='past'?'Passed':(isSel?'Selected':'1 delivery available')}</div></button>`;}).join('');
+  const free=slotState.filter(s=>s.state==='open').length;$('slot-help').innerHTML=free>0?`<span>${free} window(s) open on ${esc(fmtDate($('cust-date').value))}.</span>`:`<span>No open windows.</span>${($('cust-date').value===CONFIG.today&&CONFIG.tomorrow)?`<button type="button" onclick="switchToTomorrow()" class="px-2.5 py-0.5 rounded-lg bg-cyan-600 text-white font-semibold">Switch to Tomorrow</button>`:''}`;
+}
+async function handleNewBooking(e){
+  e.preventDefault();if(!currentUser){pendingAuthAction=()=>handleNewBooking(e);openAuthModal('login');showToast('Sign in to lock slot.');return;}
+  if(!selectedSlot){showToast('Choose an open time window first.',true);return;}
+  const btn=$('btn-booking-submit');btn.disabled=true;
+  try{const pl={date:$('cust-date').value,slotId:selectedSlot,productId:$('cust-product').value,name:$('cust-name').value.trim(),phone:$('cust-phone').value.trim(),email:$('cust-email').value.trim(),address:$('cust-address').value.trim(),notes:$('cust-notes').value.trim(),count:parseInt($('cust-count').value)||0,type:$('cust-type').value};const res=await apiCall('create_booking',pl);if(!res.success){showToast(res.error||'Failed.',true);loadSlots();return;}showToast(res.message);$('cust-notes').value='';selectedSlot=null;if(isStaff()){$('dispatch-date-filter').value=pl.date;syncMapDate(pl.date);}await refreshAllData();switchTab(isStaff()?'dispatch':'track');}finally{btn.disabled=false;}
+}
+
+const STATUS_LABEL={scheduled:'Scheduled',en_route:'Out for Delivery',delivered:'Delivered'},STATUS_BADGE={scheduled:'bg-cyan-100 text-cyan-800',en_route:'bg-amber-100 text-amber-800',delivered:'bg-emerald-100 text-emerald-800'};
+function dispatchBookings(){const d=$('dispatch-date-filter').value||CONFIG.today;return cachedBookings.filter(b=>b.date===d&&b.status!=='cancelled');}
+function syncMapDate(v){if($('map-date-filter').value!==v){$('map-date-filter').value=v;if(activeTab==='map'&&!simInterval)renderFleetMap();}}
+async function loadDispatchSlots(){if(!isStaff())return;const res=await apiCall('get_slots',null,'&date='+encodeURIComponent($('dispatch-date-filter').value||CONFIG.today));if(res.success)dispatchSlotState=res.slots;}
+async function loadDispatchBoard(){await loadDispatchSlots();renderDispatchBoard();}
+async function onDispatchDateChange(v){syncMapDate(v);await loadDispatchBoard();}
+function renderDispatchBoard(){
+  if(!isStaff())return;const bk=dispatchBookings(),cnt=s=>bk.filter(b=>b.status===s).length;
+  $('dispatch-stats').innerHTML=[['Booked',`${bk.length}/${CONFIG.slots.length}`,''],['Open',dispatchSlotState.filter(s=>s.state==='open').length,'text-emerald-600'],['Scheduled',cnt('scheduled'),'text-cyan-600'],['Out',cnt('en_route'),'text-amber-600'],['Delivered',cnt('delivered'),'text-emerald-600'],['Items',bk.reduce((a,b)=>a+b.count,0),'']].map(c=>`<div class="p-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800"><div class="text-[10px] uppercase text-slate-400 font-semibold">${c[0]}</div><div class="text-xl font-bold font-mono ${c[2]}">${c[1]}</div></div>`).join('');
+  $('kanban-columns').innerHTML=CONFIG.slots.map(slot=>{const sb=bk.filter(b=>b.slotId===slot.id),meta=dispatchSlotState.find(s=>s.id===slot.id),st=meta?meta.state:(sb.length?'booked':'open'),past=!sb.length&&(st==='past'||st==='closed'),badge=sb.length?['Booked','bg-rose-100 text-rose-800']:past?[st,'bg-slate-200 text-slate-600']:['Open','bg-emerald-100 text-emerald-800'];return`<div data-slot-col="${esc(slot.id)}" data-slot-state="${esc(st)}" class="flex flex-col rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/60 min-h-[220px] p-3"><div class="flex justify-between pb-2 mb-2 border-b border-slate-200 dark:border-slate-800"><span class="text-xs font-bold">${esc(slot.label)}</span><span class="text-[10px] font-mono px-1.5 py-0.5 rounded ${badge[1]}">${badge[0]}</span></div><div class="flex-1 space-y-2">${sb.map(b=>`<div data-booking="${esc(b.id)}" draggable="${b.status==='scheduled'?'true':'false'}" class="p-3 rounded-xl border bg-white dark:bg-slate-900 shadow-sm space-y-1.5"><div class="flex justify-between gap-2"><span class="font-bold text-xs truncate">${esc(b.name)}</span><span class="text-[10px] font-mono text-cyan-600 font-bold">${esc(b.id)}</span></div><p class="text-[11px]">${b.count}× ${esc(b.productName)}</p><p class="text-[11px] text-slate-500">${esc(b.address)}</p><div class="flex gap-1.5 pt-1 border-t border-slate-100 dark:border-slate-800"><select data-id="${esc(b.id)}" class="js-status flex-1 text-[10px] rounded px-1.5 py-1 border bg-slate-50 dark:bg-slate-800" ${b.status==='delivered'?'disabled':''}>${['scheduled','en_route','delivered'].map(s=>`<option value="${s}" ${b.status===s?'selected':''}>${STATUS_LABEL[s]}</option>`).join('')}</select>${b.status==='delivered'?'':`<button type="button" data-action="cancel" data-id="${esc(b.id)}" class="text-[10px] px-2 py-1 rounded border border-rose-200 text-rose-600">Cancel</button>`}</div></div>`).join('')||`<div class="h-24 flex items-center justify-center border-2 border-dashed border-slate-200 dark:border-slate-800 rounded-xl text-xs text-slate-400">${past?'Window passed':'Drop booking here'}</div>`}</div></div>`;}).join('');
+}
+async function handleDrop(id,tSlot,tSt){const d=$('dispatch-date-filter').value||CONFIG.today,b=cachedBookings.find(x=>x.id===id);if(!b||b.slotId===tSlot)return;if(tSt==='past'||tSt==='closed'){showToast('Cannot move to past window.',true);return;}const res=await apiCall('reschedule_booking',{id,date:d,slotId:tSlot});showToast(res.success?res.message:(res.error||'Conflict.'),!res.success);await refreshAllData();}
+async function updateBookingStatus(id,st){const res=await apiCall('update_status',{id,status:st});showToast(res.success?`Updated.`:(res.error||'Failed.'),!res.success);await refreshAllData();}
+async function cancelBooking(id){if(!confirm(`Cancel booking ${id}?`))return;const res=await apiCall('cancel_booking',{id});showToast(res.success?res.message:(res.error||'Failed.'),!res.success);await refreshAllData();}
+
+function mapBookings(){const d=$('map-date-filter').value||CONFIG.today;return cachedBookings.filter(b=>b.date===d&&b.status!=='cancelled').sort((a,b)=>a.slotId.localeCompare(b.slotId));}
+function renderFleetMap(){
+  if(!isStaff())return;const bk=mapBookings(),dc=s=>s==='delivered'?'bg-emerald-500':s==='en_route'?'bg-amber-500':'bg-cyan-500',pts='50,50 '+bk.map(b=>`${b.x},${b.y}`).join(' ')+(bk.length?' 50,50':'');
+  let html=`<svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="#06b6d4" stroke-width="0.8" stroke-dasharray="2,1" vector-effect="non-scaling-stroke"/></svg><div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)" class="z-10 w-7 h-7 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-bold text-[9px] border border-indigo-400">NISU</div><div id="sim-multicab" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);transition:all 1.2s ease" class="z-30 w-8 h-8 rounded-full bg-amber-500 flex items-center justify-center text-xs border-2 border-white truck-glow">🚚</div>`;
+  let wp='';bk.forEach((b,i)=>{html+=`<div style="position:absolute;left:${b.x}%;top:${b.y}%;transform:translate(-50%,-50%)" class="z-20 w-5 h-5 rounded-full ${dc(b.status)} text-slate-950 font-bold font-mono text-[10px] flex items-center justify-center border border-white">${i+1}</div>`;wp+=`<div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800"><div class="flex justify-between font-bold"><span>#${i+1}: ${esc(b.name)}</span><span class="font-mono text-cyan-600">${b.count}×</span></div><p class="text-[10px] text-slate-500">${esc(b.slotLabel)} · ${esc(b.address)}</p></div>`;});
+  $('map-canvas').innerHTML=html;$('waypoints-list').innerHTML=wp||'<div class="text-xs text-slate-400 p-4">No deliveries on this date.</div>';
+}
+function stopSim(){if(simInterval){clearInterval(simInterval);simInterval=null;}if($('sim-text')){$('sim-text').textContent='Simulate Multicab Run';$('sim-icon').textContent='▶';}}
+function toggleMulticabSimulation(){if(simInterval){stopSim();return;}if(!mapBookings().length){showToast('No deliveries on this date.',true);return;}simIndex=0;$('sim-text').textContent='Stop Simulation';$('sim-icon').textContent='⏹';simInterval=setInterval(()=>{const pts=[{x:50,y:50},...mapBookings().map(b=>({x:b.x,y:b.y})),{x:50,y:50}];simIndex=(simIndex+1)%pts.length;const el=$('sim-multicab');if(el){el.style.left=pts[simIndex].x+'%';el.style.top=pts[simIndex].y+'%';}},1600);}
+
+async function lookupReference(e){
+  if(e)e.preventDefault();const ref=$('lookup-ref').value.trim().toUpperCase(),p4=$('lookup-phone4').value.trim();if(!ref)return;
+  const res=await apiCall('track_lookup',null,`&ref=${encodeURIComponent(ref)}&phone4=${encodeURIComponent(p4)}`),box=$('lookup-result');box.classList.remove('hidden');
+  if(!res.success){box.innerHTML=`<div class="p-4 rounded-2xl bg-rose-50 dark:bg-rose-950/30 border border-rose-200 text-xs text-rose-700">${esc(res.error)}</div>`;return;}
+  const r=res.record;
+  if(res.kind==='order'){const idx=['pending','preparing','out_for_delivery','completed'].indexOf(r.status);box.innerHTML=`<div class="p-5 rounded-2xl bg-cyan-50/40 dark:bg-cyan-950/20 border border-cyan-200 space-y-3 text-xs"><div class="flex justify-between"><strong>${esc(r.id)} · ${esc(r.name)}</strong><span class="px-2 py-0.5 rounded-full bg-slate-900 text-white text-[10px] font-bold uppercase">${esc(r.status.replace(/_/g,' '))}</span></div>${r.status==='cancelled'?'<p class="text-rose-600 font-bold">Order Cancelled</p>':`<div class="grid grid-cols-4 gap-2 text-center text-[11px]">${['Pending','Preparing','Out for Delivery','Completed'].map((l,i)=>`<div class="p-2 rounded-xl border ${i<=idx?'bg-cyan-600 text-white border-cyan-600 font-bold':'bg-white dark:bg-slate-900 text-slate-400'}">${l}</div>`).join('')}</div>`}<div><strong>Items:</strong> ${r.items.map(i=>`${i.quantity}× ${esc(i.product_name)}`).join(', ')} · <strong>₱${Number(r.total).toLocaleString()}</strong></div><div>${esc(r.address)} · ${esc(fmtDate(r.date))} (${esc(r.slotLabel)})</div></div>`;}
+  else{box.innerHTML=`<div class="p-5 rounded-2xl bg-cyan-50/40 dark:bg-cyan-950/20 border border-cyan-200 text-xs space-y-1"><div class="flex justify-between"><strong>${esc(r.id)} · ${esc(r.name)}</strong><span class="px-2 py-0.5 rounded font-bold ${STATUS_BADGE[r.status]||''}">${esc(STATUS_LABEL[r.status]||r.status)}</span></div><div>${r.count}× ${esc(r.productName)} · ${esc(fmtDate(r.date))} (${esc(r.slotLabel)}) · ${esc(r.address)}</div></div>`;}
+}
+function renderTrackView(){const s=$('track-logged-section');if(s)s.classList.toggle('hidden',!currentUser);if(currentUser)renderTrack();}
+async function renderTrack(){
+  const box=$('track-result');if(!box||!currentUser)return;const q=$('track-query').value.trim().toLowerCase(),d=phoneKey(q);
+  let list=cachedBookings.filter(b=>b.status!=='cancelled');if(q)list=list.filter(b=>b.id.toLowerCase().includes(q)||b.name.toLowerCase().includes(q)||(d.length>=4&&!q.startsWith('nw')&&phoneKey(b.phone).includes(d)));
+  if(!list.length){box.innerHTML=`<div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 text-xs text-slate-500">No active refill slot bookings.</div>`;return;}
+  box.innerHTML=list.slice(0,40).map(b=>`<div data-booking="${esc(b.id)}" class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-2 text-xs"><div class="flex justify-between border-b border-slate-200 dark:border-slate-700 pb-2"><div><span class="font-bold text-sm">${esc(b.name)}</span> <span class="font-mono text-cyan-600">${esc(b.id)}</span></div><span class="px-2 py-0.5 rounded font-semibold ${STATUS_BADGE[b.status]||''}">${esc(STATUS_LABEL[b.status]||b.status)}</span></div><div><strong>${b.count}× ${esc(b.productName)}</strong> · ${esc(fmtDate(b.date))} · ${esc(b.slotLabel)}</div><div class="text-slate-500">${esc(b.address)}</div>${b.canEdit?`<div class="pt-2 flex flex-wrap gap-2"><input type="date" data-role="rs-date" value="${esc(b.date)}" min="${esc(CONFIG.today)}" max="${esc(CONFIG.maxDate)}" class="px-3 py-1.5 rounded-xl border bg-white dark:bg-slate-800 font-mono"><select data-role="rs-slot" class="px-3 py-1.5 rounded-xl border bg-white dark:bg-slate-800">${CONFIG.slots.map(s=>`<option value="${esc(s.id)}" ${s.id===b.slotId?'selected':''}>${esc(s.label)}</option>`).join('')}</select><button type="button" data-action="resched" class="px-4 py-1.5 rounded-xl bg-cyan-600 text-white font-bold">Reschedule</button><button type="button" data-action="cancel" class="px-4 py-1.5 rounded-xl border border-rose-300 text-rose-600 font-bold">Cancel</button></div>`:''}</div>`).join('');
+}
+async function refreshReschedSlots(card,bid){const d=card.querySelector('[data-role=rs-date]').value;if(!d)return;const res=await apiCall('get_slots',null,'&date='+encodeURIComponent(d));if(!res.success)return;const sel=card.querySelector('[data-role=rs-slot]'),keep=sel.value;sel.innerHTML=res.slots.map(s=>{const mine=s.bookingId===bid,blk=!mine&&s.state!=='open';return`<option value="${esc(s.id)}" ${blk?'disabled':''} ${s.id===keep&&!blk?'selected':''}>${esc(s.label)}${mine?' (current)':blk?` (${s.state})`:''}</option>`;}).join('');}
+async function confirmReschedule(card,id){const res=await apiCall('reschedule_booking',{id,date:card.querySelector('[data-role=rs-date]').value,slotId:card.querySelector('[data-role=rs-slot]').value});showToast(res.success?res.message:(res.error||'Conflict.'),!res.success);await refreshAllData();}
+
+function setOutboxFilter(f,r=true){outboxFilter=f;document.querySelectorAll('.outbox-filter-btn').forEach(b=>{const on=b.dataset.outboxFilter===f;['bg-white','dark:bg-slate-700','text-cyan-700','shadow-sm'].forEach(c=>b.classList.toggle(c,on));});if(r)renderOutboxList();}
+function renderOutboxList(){
+  if(!$('outbox-list'))return;let list=cachedNotifications;
+  if(isStaff()){if(outboxFilter==='customer')list=list.filter(n=>n.audience!=='admin');else if(outboxFilter==='admin')list=list.filter(n=>n.audience==='admin'||n.isMine);}
+  $('outbox-list').innerHTML=list.length?list.map(n=>`<div class="py-3 flex justify-between gap-4"><div class="space-y-1 min-w-0"><div class="flex items-center gap-2 flex-wrap"><span class="text-xs font-bold">${esc(n.recipient)}</span><span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-cyan-100 text-cyan-800 font-bold">${esc(n.channel)}</span>${isStaff()?`<span class="text-[10px] font-mono px-1.5 py-0.5 rounded ${n.audience==='admin'?'bg-indigo-100 text-indigo-800':'bg-emerald-100 text-emerald-800'} font-bold">${n.audience==='admin'?'Admin':'Customer'}</span>`:''}<span class="text-[10px] font-mono text-slate-400">${esc(n.type)}</span></div><p class="text-xs text-slate-600 dark:text-slate-400 font-mono break-words">${esc(n.text)}</p></div><span class="text-[10px] text-slate-400 font-mono shrink-0">${esc(String(n.time).slice(0,16))}</span></div>`).join(''):'<div class="py-6 text-center text-xs text-slate-400">No notifications yet.</div>';
+}
+async function updateOutboxUI(){if(!currentUser)return;const res=await apiCall('get_notifications');if(!res.success)return;cachedNotifications=res.notifications||[];outboxCount=cachedNotifications.length;document.querySelectorAll('.outbox-count').forEach(e=>{e.textContent=outboxCount;});renderOutboxList();}
+async function triggerReminders(){const res=await apiCall('trigger_reminder',{});showToast(res.success?res.message:(res.error||'None.'),!res.success);if(res.success)await updateOutboxUI();}
+async function resetDemoData(){if(!confirm('Reset refill slot bookings to 4 sample records?'))return;const res=await apiCall('reset_demo',{});showToast(res.success?res.message:(res.error||'Failed.'),!res.success);if(res.success)await refreshAllData();}
+function renderFaq(){if($('faq-accordion'))$('faq-accordion').innerHTML=(CONFIG.faq||[]).map(f=>`<details class="group rounded-2xl border border-slate-200 dark:border-slate-800 p-4 open:bg-slate-50 dark:open:bg-slate-800/40"><summary class="cursor-pointer font-bold text-sm flex justify-between list-none"><span>${esc(f.q)}</span><span class="text-cyan-600 font-mono group-open:rotate-45 transition-transform">+</span></summary><p class="text-xs text-slate-600 dark:text-slate-300 mt-2">${esc(f.a)}</p></details>`).join('');}
+async function handleContactSubmit(e){e.preventDefault();const res=await apiCall('submit_contact',{name:$('contact-name').value.trim(),email:$('contact-email').value.trim(),phone:$('contact-phone').value.trim(),subject:$('contact-subject').value.trim(),message:$('contact-message').value.trim()});showToast(res.success?res.message:(res.error||'Failed.'),!res.success);if(res.success)e.target.reset();}
+async function reloadCatalog(){const res=await apiCall('get_catalog');if(res.success){catalog=res.catalog||[];promotions=res.promos||[];}}
+async function refreshAllData(quiet=false){if(!currentUser)return;const t=[apiCall('get_bookings'),loadSlots(),updateOutboxUI()];if(isStaff())t.push(loadDispatchSlots());const[b]=await Promise.all(t);if(b.success){cachedBookings=b.bookings;if(!dragging&&activeTab==='dispatch')renderDispatchBoard();if(!simInterval&&activeTab==='map')renderFleetMap();if(activeTab==='track')renderTrack();}else if(!quiet&&b.error)showToast(b.error,true);}
+function startPolling(){stopPolling();pollTimer=setInterval(()=>{if(!document.hidden&&currentUser)refreshAllData(true);},30000);}
+function stopPolling(){if(pollTimer){clearInterval(pollTimer);pollTimer=null;}}
+function toggleDarkMode(){const d=document.documentElement.classList.toggle('dark');try{localStorage.setItem('nisu_theme',d?'dark':'light');}catch(e){}}
+
+document.addEventListener('DOMContentLoaded', async () => {
+  document.addEventListener('click', e => {
+    if (e.target?.id==='policy-modal') closePolicy();
+    if (e.target?.id==='auth-modal') closeAuthModal();
+    if (e.target?.id==='cart-drawer') closeCartDrawer();
+    if (!e.target.closest('#header-search-input') && !e.target.closest('#search-suggestions')) $('search-suggestions')?.classList.add('hidden');
+  });
+  document.addEventListener('keydown', e => { if (e.key==='Escape') { closePolicy(); closeAuthModal(); closeCartDrawer(); } });
+  $('booking-slot-grid').addEventListener('click', e => { const b=e.target.closest('[data-slot]'); if(!b)return; const s=slotState.find(x=>x.id===b.dataset.slot); if(!s)return; if(s.state!=='open'){showToast(`${s.label} is ${s.state}.`,true);return;} selectedSlot=s.id; renderSlotGrid(); });
+  const kb=$('kanban-columns');
+  kb.addEventListener('dragstart', e => { const c=e.target.closest('[data-booking]'); if(!c||c.getAttribute('draggable')!=='true')return; dragging=true; e.dataTransfer.setData('text/plain',c.dataset.booking); });
+  kb.addEventListener('dragend', () => { dragging=false; kb.querySelectorAll('.drag-over').forEach(c=>c.classList.remove('drag-over')); });
+  kb.addEventListener('dragover', e => { const c=e.target.closest('[data-slot-col]'); if(c){e.preventDefault();c.classList.add('drag-over');} });
+  kb.addEventListener('dragleave', e => { const c=e.target.closest('[data-slot-col]'); if(c&&!c.contains(e.relatedTarget))c.classList.remove('drag-over'); });
+  kb.addEventListener('drop', e => { const c=e.target.closest('[data-slot-col]'); if(!c)return; e.preventDefault(); c.classList.remove('drag-over'); dragging=false; handleDrop(e.dataTransfer.getData('text/plain'),c.dataset.slotCol,c.dataset.slotState); });
+  kb.addEventListener('change', e => { const s=e.target.closest('.js-status'); if(s) updateBookingStatus(s.dataset.id,s.value); });
+  kb.addEventListener('click', e => { const b=e.target.closest('[data-action=cancel]'); if(b) cancelBooking(b.dataset.id); });
+  const tr=$('track-result');
+  tr.addEventListener('click', e => { const b=e.target.closest('[data-action]'); if(!b)return; const c=b.closest('[data-booking]'); if(!c)return; if(b.dataset.action==='resched')confirmReschedule(c,c.dataset.booking); if(b.dataset.action==='cancel')cancelBooking(c.dataset.booking); });
+  tr.addEventListener('change', e => { if(e.target.matches('[data-role=rs-date]')){const c=e.target.closest('[data-booking]');if(c)refreshReschedSlots(c,c.dataset.booking);} });
+
+  const res = await apiCall('current_user');
+  if (!res.success) { showToast(res.error || 'Initialization failed.', true); return; }
+  catalog = res.catalog || []; promotions = res.promos || []; wishlist = res.wishlist || []; currentUser = res.user || null;
+  ['cust-date','dispatch-date-filter','map-date-filter'].forEach(id => { if ($(id)) $(id).value = CONFIG.today; });
+  if ($('cust-date')) { $('cust-date').min = CONFIG.today; $('cust-date').max = CONFIG.maxDate; }
+  if ($('cust-count')) $('cust-count').max = CONFIG.maxJugs;
+  populateBookingProductSelect(); renderFaq(); updateCartBadge(); applyUserState();
+  heroTimer = setInterval(() => { if (activeTab === 'home') setHeroSlide(heroIndex + 1); }, 7000);
+
+  // Parse clean Netlify URLs (/shop/bottled-water, /product/purified-5gal, /about, etc.)
+  const segs = window.location.pathname.replace(/^\/+|\/+$/g, '').split('/').filter(Boolean);
+  let startPage = segs[0] || 'home';
+  if (startPage === 'privacy-policy') startPage = 'privacy';
+  const valid = ['home','shop','product','booking','track','about','contact','faq','privacy','terms','account','checkout','admin','dispatch','map','outbox'];
+  if (!valid.includes(startPage)) startPage = 'home';
+  if (startPage === 'shop' && segs[1]) shopCategory = segs[1];
+  if (startPage === 'product' && segs[1]) openProduct(segs[1]);
+  else switchTab(startPage);
+});
+</script>
+</body>
+</html>

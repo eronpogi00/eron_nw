@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://your-site.netlify.app/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://your-site.netlify.app/shop</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://your-site.netlify.app/shop/bottled-water</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://your-site.netlify.app/shop/water-refills</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://your-site.netlify.app/shop/dispensers</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://your-site.netlify.app/shop/accessories</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://your-site.netlify.app/booking</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://your-site.netlify.app/about</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://your-site.netlify.app/contact</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://your-site.netlify.app/faq</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://your-site.netlify.app/privacy-policy</loc><changefreq>yearly</changefreq></url>
+  <url><loc>https://your-site.netlify.app/terms</loc><changefreq>yearly</changefreq></url>
+</urlset>
